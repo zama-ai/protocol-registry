@@ -18,7 +18,7 @@
     },
     "ethereum_sepolia": {
       "address_type": "evm",
-      "block_explorer": "https://sepolia.etherscan.io",
+      "block_explorer": "https://eth-sepolia.blockscout.com",
       "chain_id": 11155111,
       "display_name": "Ethereum Sepolia",
       "lz_endpoint_address": "0x6EDCE65403992e310A62460808c4b910D972f10f",
@@ -58,50 +58,31 @@
     "AMOY_ACL_HOST": {
       "address": "0xD99Cb9Fc3c42c87f2A4A12e8Fd60318d6bDdf985",
       "chain": "polygon_amoy",
-      "owner": "AMOY_SAFE",
-      "owner_address": "0xF0b1FE5DecfFe400fb141BBEAF9B181bCF76E3Cb",
+      "owner": "AMOY_DAO",
+      "owner_address": "0x46A35F653F7A898aE2072FcEC029b053BD0626A1",
       "source_verified": true,
       "type": "fhevm_acl"
     },
-    "AMOY_ADMIN_MODULE": {
-      "address": "0x43cdd2cCbeB38Eb62fDf54e17aFBabf450ebBB01",
+    "AMOY_CONFIDENTIAL_BRIDGE": {
+      "address": "0x9B3A6c0cCcEE46B60287dA0C915E79cC238bB392",
       "chain": "polygon_amoy",
-      "type": "admin_module"
+      "note": "Deployed as an empty proxy on 2026-10-28, initialized as ConfidentialBridge (fhevm v0.14.4) by proposal AMOY-2 on 2026-10-29.",
+      "owner": "AMOY_DAO",
+      "owner_address": "0x46A35F653F7A898aE2072FcEC029b053BD0626A1",
+      "type": "fhevm_confidential_bridge"
     },
-    "AMOY_CONFIDENTIAL_USDC_MOCK": {
-      "address": "0x7a1728f2A07cE4D62167dE1348af168509011b7b",
+    "AMOY_DAO": {
+      "address": "0x46A35F653F7A898aE2072FcEC029b053BD0626A1",
+      "app": "https://app.aragon.org/dao/polygon-amoy/0x46A35F653F7A898aE2072FcEC029b053BD0626A1/",
       "chain": "polygon_amoy",
-      "deployment_block": 43046851,
-      "owner": "AMOY_SAFE",
-      "owner_address": "0xF0b1FE5DecfFe400fb141BBEAF9B181bCF76E3Cb",
-      "symbol": "cUSDCMock",
-      "type": "confidential_wrapper",
-      "underlying_token": "0x8516e725223e3F829537D6A877E1aAE954811B69"
-    },
-    "AMOY_CONFIDENTIAL_USDT_MOCK": {
-      "address": "0x2ABad2203Eba104b52cf040cCcFA100Df15687F8",
-      "chain": "polygon_amoy",
-      "deployment_block": 43049336,
-      "owner": "AMOY_SAFE",
-      "owner_address": "0xF0b1FE5DecfFe400fb141BBEAF9B181bCF76E3Cb",
-      "symbol": "cUSDTMock",
-      "type": "confidential_wrapper",
-      "underlying_token": "0x164F5A056166d8F2ce09FdAc6d040209a8C94d01"
+      "note": "Aragon governance DAO on Polygon Amoy. Owns AMOY_ACL_HOST since 2026-10-27.",
+      "type": "aragon_dao"
     },
     "AMOY_FHEVM_EXECUTOR": {
       "address": "0x89420269f61e4db00545cd99da0aEcA7fF0912f9",
       "chain": "polygon_amoy",
       "source_verified": true,
       "type": "fhevm_executor"
-    },
-    "AMOY_GOVERNANCE_OAPP_RECEIVER": {
-      "address": "0x696fCA81b616b4cd08Ea436492a443046fF3c6a6",
-      "chain": "polygon_amoy",
-      "delegate": "AMOY_SAFE",
-      "delegate_address": "0xF0b1FE5DecfFe400fb141BBEAF9B181bCF76E3Cb",
-      "owner": "AMOY_SAFE",
-      "owner_address": "0xF0b1FE5DecfFe400fb141BBEAF9B181bCF76E3Cb",
-      "type": "layerzero_oapp_receiver"
     },
     "AMOY_HCU_LIMIT": {
       "address": "0x462f1920A9a7b5Aa74A36c3f49E38C34392B0546",
@@ -134,21 +115,6 @@
       "chain": "polygon_amoy",
       "source_verified": true,
       "type": "fhevm_protocol_config"
-    },
-    "AMOY_SAFE": {
-      "address": "0xF0b1FE5DecfFe400fb141BBEAF9B181bCF76E3Cb",
-      "chain": "polygon_amoy",
-      "note": "3/5 Zama wallets",
-      "threshold": 3,
-      "total_signers": 5,
-      "type": "gnosis_safe"
-    },
-    "AMOY_TOKEN_WRAPPER_REGISTRY": {
-      "address": "0xF486c3D4F4562760A43883e72E8D6f6Cf2EFdA94",
-      "chain": "polygon_amoy",
-      "owner": "AMOY_SAFE",
-      "owner_address": "0xF0b1FE5DecfFe400fb141BBEAF9B181bCF76E3Cb",
-      "type": "token_wrapper_registry"
     },
     "AMOY_USDC_MOCK": {
       "address": "0x8516e725223e3F829537D6A877E1aAE954811B69",
@@ -189,6 +155,84 @@
       "underlying_token": "USDC_MOCK",
       "underlying_token_address": "0x9b5Cd13b8eFbB58Dc25A05CF411D8056058aDFfF"
     },
+    "BNB_ACL_HOST": {
+      "address": "0x9Adac873Ae2f737AF011f0778305Cff0B220ac36",
+      "chain": "bsc_testnet",
+      "owner": "BNB_TESTNET_DAO",
+      "owner_address": "0xE3c1b892FfC56d7653c7F9c76Bc2D91AEe768d17",
+      "source_verified": true,
+      "type": "fhevm_acl"
+    },
+    "BNB_CONFIDENTIAL_BRIDGE": {
+      "address": "0x09564bb4558A45422e467050f7a5939468542FcD",
+      "chain": "bsc_testnet",
+      "owner": "BNB_TESTNET_DAO",
+      "owner_address": "0xE3c1b892FfC56d7653c7F9c76Bc2D91AEe768d17",
+      "source_verified": true,
+      "type": "fhevm_confidential_bridge"
+    },
+    "BNB_CONFIDENTIAL_USDC_MOCK": {
+      "address": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+      "chain": "bsc_testnet",
+      "deployment_block": 143691546,
+      "owner": "BNB_TESTNET_DAO",
+      "owner_address": "0xE3c1b892FfC56d7653c7F9c76Bc2D91AEe768d17",
+      "symbol": "cUSDCMock",
+      "type": "confidential_wrapper",
+      "underlying_token": "0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC"
+    },
+    "BNB_FHEVM_EXECUTOR": {
+      "address": "0x24f6bBCd97E2FE90E43cb9C32B89A9828d8Ece08",
+      "chain": "bsc_testnet",
+      "source_verified": true,
+      "type": "fhevm_executor"
+    },
+    "BNB_HCU_LIMIT": {
+      "address": "0x7bDfa66E82659de3e47C6bc69E97B82f7142441E",
+      "chain": "bsc_testnet",
+      "source_verified": true,
+      "type": "fhevm_hcu_limit"
+    },
+    "BNB_INPUT_VERIFIER": {
+      "address": "0xDd378841F0125656b97818d9d371e1027Df4c424",
+      "chain": "bsc_testnet",
+      "source_verified": true,
+      "type": "fhevm_verifier"
+    },
+    "BNB_KMS_VERIFIER": {
+      "address": "0x1F7CAD0c05fDED5F988683AdfDB4F242b310cdcB",
+      "chain": "bsc_testnet",
+      "source_verified": true,
+      "type": "fhevm_kms_verifier"
+    },
+    "BNB_PAUSER_SET_HOST": {
+      "address": "0x50BE8E5f57bd7A8A22fEfd0340Bbe8b425A4a1A3",
+      "chain": "bsc_testnet",
+      "note": "Immutable PauserSet on BNB Testnet. Registered pauser: 0xb7D919BDC506E23BE2f34E9dBa25B2Af4C5141f0",
+      "source_verified": true,
+      "type": "pauser_set"
+    },
+    "BNB_PROTOCOL_CONFIG": {
+      "address": "0xC320dd3d4e15D8E4c20dff42fE09Aa936A88b3ED",
+      "chain": "bsc_testnet",
+      "source_verified": true,
+      "type": "fhevm_protocol_config"
+    },
+    "BNB_TESTNET_DAO": {
+      "address": "0xE3c1b892FfC56d7653c7F9c76Bc2D91AEe768d17",
+      "app": "https://app.aragon.org/dao/bnb-testnet/0xE3c1b892FfC56d7653c7F9c76Bc2D91AEe768d17/",
+      "chain": "bsc_testnet",
+      "note": "Aragon governance DAO on BNB Testnet. Owns BNB_ACL_HOST since 2026-11-17.",
+      "type": "aragon_dao"
+    },
+    "BNB_TOKEN_WRAPPER_REGISTRY": {
+      "address": "0x84c5B9669b1BA109D31096c64AFEF1473Ac4Db43",
+      "chain": "bsc_testnet",
+      "note": "ConfidentialTokenWrappersRegistry. Lists the chain's confidential wrappers.",
+      "owner": "BNB_TESTNET_DAO",
+      "owner_address": "0xE3c1b892FfC56d7653c7F9c76Bc2D91AEe768d17",
+      "type": "token_wrapper_registry"
+    },
     "BRON_MOCK": {
       "address": "0xFf021fB13cA64e5354c62c954b949a88cfDEb25E",
       "chain": "ethereum_sepolia",
@@ -203,114 +247,13 @@
       "chain": "gateway_testnet",
       "type": "gateway_ciphertext_commits"
     },
-    "CONFIDENTIAL_ARMCWBTC": {
-      "address": "0xDDA548CD0f2602Be317A20664c800F9b4DfA53da",
+    "CONFIDENTIAL_BRIDGE": {
+      "address": "0x5E086c3046dd104230dfaA51FBdefaBda3BEb996",
       "chain": "ethereum_sepolia",
-      "deployment_block": 11612885,
+      "note": "Deployed as an empty proxy on 2026-10-28, initialized as ConfidentialBridge (fhevm v0.14.4) by proposal SETUP_1-54 on 2026-10-29.",
       "owner": "PROTOCOL_DAO",
       "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "carmWBTCs",
-      "type": "confidential_wrapper",
-      "underlying_token": "CONFIDENTIAL_WINTERMUTE_WBTC_VAULT",
-      "underlying_token_address": "0xe5A5b28809fC23c1207cFCD4BB50C613e6bf36D4"
-    },
-    "CONFIDENTIAL_ARMUSDCP": {
-      "address": "0x2Aa3e01a8A3676C2e272d41F13B91823493f9354",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612859,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "carmUSDCp",
-      "type": "confidential_wrapper",
-      "underlying_token": "WINTERMUTE_USDC_PRIME_VAULT",
-      "underlying_token_address": "0xA53C74D16B4c0cc5fA80CFA84E4134F2a897899c"
-    },
-    "CONFIDENTIAL_ARMUSDCS": {
-      "address": "0xedcEC2fD6A4EB5eaE928098829505E5C15e4e71b",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612853,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "carmUSDCs",
-      "type": "confidential_wrapper",
-      "underlying_token": "WINTERMUTE_USDC_SELECT_VAULT",
-      "underlying_token_address": "0xa20bC6F7463EAaf600a9E0720aA687a506024fba"
-    },
-    "CONFIDENTIAL_ARMUSDTP": {
-      "address": "0xd950fE9A9c32ddBd9217627C36Ad674F7F38c645",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612869,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "carmUSDTp",
-      "type": "confidential_wrapper",
-      "underlying_token": "WINTERMUTE_USDT_PRIME_VAULT",
-      "underlying_token_address": "0x7e66fad0228dc080A8Ead12e7F6f43C687ECA903"
-    },
-    "CONFIDENTIAL_ARMUSDTS": {
-      "address": "0x1F9dD3AC16293D5067Db6e81aFFdBbd5d4cA70e9",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612864,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "carmUSDTs",
-      "type": "confidential_wrapper",
-      "underlying_token": "WINTERMUTE_USDT_SELECT_VAULT",
-      "underlying_token_address": "0xbB4BC344517c55f4cB46cC0B1726F2d8Ea946568"
-    },
-    "CONFIDENTIAL_AUSD": {
-      "address": "0xb037DebA1a0cf7e4dA65670c0377BF972a52eD3c",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612887,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "cAUSD",
-      "type": "confidential_wrapper",
-      "underlying_token": "0xa9012a055bd4e0eDfF8Ce09f960291C09D5322dC"
-    },
-    "CONFIDENTIAL_BBQTGBP": {
-      "address": "0x993E84AdDd0Ca29E723C98a2507a0e7570413580",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612847,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "cbbqTGBP",
-      "type": "confidential_wrapper",
-      "underlying_token": "STEAKHOUSE_TGBP_VAULT",
-      "underlying_token_address": "0xeA496D703b5AAeD1fb090C9A93A02499745E5A9A"
-    },
-    "CONFIDENTIAL_BBQUSDC": {
-      "address": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612831,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "cbbqUSDC",
-      "type": "confidential_wrapper",
-      "underlying_token": "STEAKHOUSE_USDC_HIGH_YIELD_VAULT",
-      "underlying_token_address": "0x8c309e5F28CA7fAdE124ac2436F8d476bd6C6f74"
-    },
-    "CONFIDENTIAL_BBQUSDT": {
-      "address": "0xd7a31E6A1859Bc42D2C7ef8c34D7c92AC3780b4a",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612841,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "cbbqUSDT",
-      "type": "confidential_wrapper",
-      "underlying_token": "STEAKHOUSE_USDT_HIGH_YIELD_VAULT",
-      "underlying_token_address": "0x1679949B5a13D8DC7d4256F073F6a9b2715021e1"
-    },
-    "CONFIDENTIAL_BITWISE_USDC_RWA": {
-      "address": "0xc8971a7ff76A16bB052F118d982985aF23325965",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612926,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "cbwUSDCr",
-      "type": "confidential_wrapper",
-      "underlying_token": "BITWISE_USDC_RWA_LENDING_VAULT",
-      "underlying_token_address": "0x5461A9daA6392F8f99AC4825EE1254De00d36Ff0"
+      "type": "fhevm_confidential_bridge"
     },
     "CONFIDENTIAL_BRON_MOCK": {
       "address": "0xaa5612FA27c927a0c7961f5AEFEE5ba3A0F9C891",
@@ -322,32 +265,10 @@
       "type": "confidential_wrapper",
       "underlying_token": "0xFf021fB13cA64e5354c62c954b949a88cfDEb25E"
     },
-    "CONFIDENTIAL_FAUSDE": {
-      "address": "0x5f7b705c4877a1A509aF415De21DAAeD0B137801",
+    "CONFIDENTIAL_GTUSDCF": {
+      "address": "0x16F928eb87505eDD08554aa8B28c30f46F7B0c66",
       "chain": "ethereum_sepolia",
-      "deployment_block": 11612892,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "cfAUSDe",
-      "type": "confidential_wrapper",
-      "underlying_token": "FLOWDESK_AUSD_RWA_VAULT",
-      "underlying_token_address": "0xDbf85924729EB2924119f96DC52C7287507c97aF"
-    },
-    "CONFIDENTIAL_FCUSDT": {
-      "address": "0x9ED813cf5572AdBe0A62DB631293e806a5c104e9",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612901,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "cfUSDTe",
-      "type": "confidential_wrapper",
-      "underlying_token": "FLOWDESK_USDT_HIGH_YIELD_VAULT",
-      "underlying_token_address": "0x24A3DB588181629f74d225C61625355d20B6cd1a"
-    },
-    "CONFIDENTIAL_GAUNTLET_USDC_FRONTIER": {
-      "address": "0x44F5446cCE7A49553Ba1A0d115c9Bc5E69F21781",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612907,
+      "deployment_block": 12125606,
       "owner": "PROTOCOL_DAO",
       "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
       "symbol": "cgtusdcf",
@@ -355,60 +276,25 @@
       "underlying_token": "GAUNTLET_USDC_FRONTIER_VAULT",
       "underlying_token_address": "0xAbca19eaBB28E7Af4D4497916e3212E705Bbed59"
     },
-    "CONFIDENTIAL_PENDLEUSDC": {
-      "address": "0x433303C2B462EbA4bAda3E2665EC45dbA6478Bb6",
+    "CONFIDENTIAL_LINK": {
+      "address": "0x5d25a8B488354523A9105f541F428c1524b5eB64",
       "chain": "ethereum_sepolia",
-      "deployment_block": 11612874,
+      "deployment_block": 12125608,
       "owner": "PROTOCOL_DAO",
       "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "carmUSDCl",
+      "symbol": "cLINK",
       "type": "confidential_wrapper",
-      "underlying_token": "WINTERMUTE_USDC_PENDLE_LOOPING_VAULT",
-      "underlying_token_address": "0x6A3CE25499643a5Fe2cF80FB6fBC508c27513436"
+      "underlying_token": "0x779877A7B0D9E8603169DdbD7836e478b4624789"
     },
-    "CONFIDENTIAL_ROXCUSDC": {
-      "address": "0x53565fCE8b9D81CC4000f635aF97f394F0209fCF",
+    "CONFIDENTIAL_STEAKCUSDC_MOCK": {
+      "address": "0x13F7d34A4f0102734F19E3Ff16e068Fe194B28c4",
       "chain": "ethereum_sepolia",
-      "deployment_block": 11612921,
+      "deployment_block": 11167093,
       "owner": "PROTOCOL_DAO",
       "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "croxUSDCr",
+      "symbol": "csteakcUSDC (Mock)",
       "type": "confidential_wrapper",
-      "underlying_token": "ROCKAWAYX_USDC_RWA_VAULT",
-      "underlying_token_address": "0x94D71dfaD007C2F5e9E9340ae72703222489c430"
-    },
-    "CONFIDENTIAL_ROXUSDCY": {
-      "address": "0xA88CF3eE286CEAbE600BEc431BbF2Bf4007d78a0",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612912,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "croxUSDCy",
-      "type": "confidential_wrapper",
-      "underlying_token": "ROCKAWAYX_USDC_HIGH_YIELD_VAULT",
-      "underlying_token_address": "0x22ecd6Ff385BAA1728ac8F43B4C4bdaEF3B6D2A7"
-    },
-    "CONFIDENTIAL_STEAKCUSDC": {
-      "address": "0x3f07Ef5A0C1E633DDfDC59b96218f8ED5b1d6f71",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612826,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "csteakcUSDC",
-      "type": "confidential_wrapper",
-      "underlying_token": "STEAKHOUSE_CONFIDENTIAL_PRIME_USDC_VAULT",
-      "underlying_token_address": "0x3DEcCf4D7C98B573faBA29f695CA06f568E2801f"
-    },
-    "CONFIDENTIAL_STEAKUSDT": {
-      "address": "0x3ddab417b351282676c5E38AF5c5dce66C131298",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612836,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "csteakUSDT",
-      "type": "confidential_wrapper",
-      "underlying_token": "STEAKHOUSE_USDT_PRIME_VAULT",
-      "underlying_token_address": "0x7A9C06bB09A98E64680622aD3B7455c03e983780"
+      "underlying_token": "0x6AB54988261AEC573a2CA13cF802d3B1114f864C"
     },
     "CONFIDENTIAL_SWAP": {
       "address": "0xab86445f72A64A99C8d248dcE004915B45C88e20",
@@ -457,16 +343,6 @@
       "symbol": "cUSDTMock",
       "type": "confidential_wrapper",
       "underlying_token": "0xa7dA08FafDC9097Cc0E7D4f113A61e31d7e8e9b0"
-    },
-    "CONFIDENTIAL_WBTC": {
-      "address": "0x4bCCb68Ab353cb1472DEA27577d30aA345402cC7",
-      "chain": "ethereum_sepolia",
-      "deployment_block": 11612876,
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "cWBTC",
-      "type": "confidential_wrapper",
-      "underlying_token": "0x29f2D40B0605204364af54EC677bD022dA425d03"
     },
     "CONFIDENTIAL_WETH_MOCK": {
       "address": "0x46208622DA27d91db4f0393733C8BA082ed83158",
@@ -527,7 +403,8 @@
       "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
       "symbol": "cZAMAMock",
       "type": "confidential_wrapper",
-      "underlying_token": "0x75355a85c6FB9df5f0C80FF54e8747EEe9a0BF57"
+      "underlying_token": "ZAMA_MOCK",
+      "underlying_token_address": "0x9216F67a276B4bf1D883C4Ec24095C2bc53C2ef4"
     },
     "DECRYPTION": {
       "address": "0x5D8BD78e2ea6bbE41f26dFe9fdaEAa349e077478",
@@ -644,6 +521,18 @@
       "source_verified": true,
       "type": "vault_batcher"
     },
+    "GAUNTLET_USDC_FRONTIER_V2_DEPOSIT_VAULT_BATCHER": {
+      "address": "0x3bF788Df17883354e36ce484666AEDF480eC830E",
+      "chain": "ethereum_sepolia",
+      "note": "Deposit vault batcher (erc4626). Batches confidential assets into the gauntlet-usdc-frontier-v2 vault. Deploy block 12126051.",
+      "type": "vault_batcher"
+    },
+    "GAUNTLET_USDC_FRONTIER_V2_REDEEM_VAULT_BATCHER": {
+      "address": "0x348c6057d679C5F6Fab034d38872E40394B06849",
+      "chain": "ethereum_sepolia",
+      "note": "Redeem vault batcher (erc4626). Batches confidential share redemptions from the gauntlet-usdc-frontier-v2 vault.",
+      "type": "vault_batcher"
+    },
     "GAUNTLET_USDC_FRONTIER_VAULT": {
       "address": "0xAbca19eaBB28E7Af4D4497916e3212E705Bbed59",
       "chain": "ethereum_sepolia",
@@ -661,16 +550,6 @@
       "owner": "GATEWAY_SAFE",
       "owner_address": "0x3241b3A4036a356c5D7e36a432Da2B8e5739D9c9",
       "type": "layerzero_oapp_receiver"
-    },
-    "GOVERNANCE_OAPP_SENDER_TO_AMOY": {
-      "address": "0xe57ea2f14f3051296d3965Bae8caAF86acdd6050",
-      "chain": "ethereum_sepolia",
-      "delegate": "PROTOCOL_DAO",
-      "delegate_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "note": "Sends governance messages from Sepolia to Polygon Amoy via LayerZero",
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "type": "layerzero_oapp_sender"
     },
     "GOVERNANCE_OAPP_SENDER_TO_GATEWAY": {
       "address": "0x909692c2f4979ca3fa11B5859d499308A1ec4932",
@@ -1516,12 +1395,9 @@
       "type": "erc20"
     },
     "ZAMA_MOCK": {
-      "address": "0x75355a85c6FB9df5f0C80FF54e8747EEe9a0BF57",
+      "address": "0x9216F67a276B4bf1D883C4Ec24095C2bc53C2ef4",
       "chain": "ethereum_sepolia",
-      "note": "Mock ZAMA for confidential wrapper. Minting restricted to 1M tokens",
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
-      "symbol": "ZAMAMock",
+      "note": "Mock ZAMA",
       "type": "erc20"
     },
     "ZAMA_OFT_ADAPTER": {
@@ -1541,12 +1417,6 @@
       "owner": "GATEWAY_SAFE",
       "owner_address": "0x3241b3A4036a356c5D7e36a432Da2B8e5739D9c9",
       "type": "layerzero_oft"
-    },
-    "ZAMA_STAKING_MOCK": {
-      "address": "0x9216F67a276B4bf1D883C4Ec24095C2bc53C2ef4",
-      "chain": "ethereum_sepolia",
-      "note": "Simple mintable mock ERC20 for staking contract testing. Symbol: ZAMAMock",
-      "type": "erc20"
     },
     "ZAMA_TOKEN": {
       "address": "0xa798B04149e7a61cc95B7D114AD420e8969eA268",
@@ -1577,18 +1447,6 @@
       "optional_dvns": [],
       "optional_threshold": 0,
       "pathway": "gateway_testnet -> ethereum_sepolia",
-      "required_dvns": [
-        "LayerZero Labs"
-      ]
-    },
-    {
-      "a_chain": "ethereum_sepolia",
-      "a_to_b_confirmations": 15,
-      "b_chain": "polygon_amoy",
-      "b_to_a_confirmations": 120,
-      "optional_dvns": [],
-      "optional_threshold": 0,
-      "pathway": "ethereum_sepolia -> polygon_amoy",
       "required_dvns": [
         "LayerZero Labs"
       ]

@@ -10,7 +10,7 @@
     },
     "ethereum": {
       "address_type": "evm",
-      "block_explorer": "https://etherscan.io",
+      "block_explorer": "https://eth.blockscout.com",
       "chain_id": 1,
       "display_name": "Ethereum",
       "lz_endpoint_address": "0x1a44076050125825900e736c501f859c50fE728c",
@@ -35,7 +35,7 @@
     },
     "polygon": {
       "address_type": "evm",
-      "block_explorer": "https://polygonscan.com/",
+      "block_explorer": "https://polygon.blockscout.com",
       "chain_id": 137,
       "display_name": "Polygon",
       "lz_endpoint_id": 30109
@@ -95,6 +95,72 @@
       "threshold": 3,
       "total_signers": 5,
       "type": "gnosis_safe"
+    },
+    "BSC_ACL_HOST": {
+      "address": "0xf54F39596A0CADd7b6f3611053e710CC334f5bc9",
+      "chain": "bsc",
+      "note": "Owned by the deployer EOA until ownership is transferred.",
+      "source_verified": true,
+      "type": "fhevm_acl"
+    },
+    "BSC_CONFIDENTIAL_BRIDGE": {
+      "address": "0x5ca9f17d67e2Ab6189Cf50b112732331968725eD",
+      "chain": "bsc",
+      "source_verified": true,
+      "type": "fhevm_confidential_bridge"
+    },
+    "BSC_DAO": {
+      "address": "0x0b34DBdC20faD4ba72bEc8Db7C9B9B6B5831fb27",
+      "app": "https://app.aragon.org/dao/bnb-mainnet/0x0b34DBdC20faD4ba72bEc8Db7C9B9B6B5831fb27/",
+      "chain": "bsc",
+      "note": "Aragon governance DAO on BSC.",
+      "type": "aragon_dao"
+    },
+    "BSC_FHEVM_EXECUTOR": {
+      "address": "0x2bD8708Aab9DE5D65f52E351893878e4D6a0db25",
+      "chain": "bsc",
+      "source_verified": true,
+      "type": "fhevm_executor"
+    },
+    "BSC_HCU_LIMIT": {
+      "address": "0x583C297C7A03F2Ed75fA66116CE4765CCe5A4A27",
+      "chain": "bsc",
+      "source_verified": true,
+      "type": "fhevm_hcu_limit"
+    },
+    "BSC_INPUT_VERIFIER": {
+      "address": "0x0F2F81FCE830d920B83fF67BA0b3CB2F1eD05104",
+      "chain": "bsc",
+      "source_verified": true,
+      "type": "fhevm_verifier"
+    },
+    "BSC_KMS_VERIFIER": {
+      "address": "0x38956e8Cf7Fd93C1EC70740b14Ba81CB75cFa06F",
+      "chain": "bsc",
+      "source_verified": true,
+      "type": "fhevm_kms_verifier"
+    },
+    "BSC_MULTISIG": {
+      "address": "0x2D8600d67c5d89115aA17698D80875a899BA644c",
+      "chain": "bsc",
+      "note": "Has execution permission on BSC_DAO.",
+      "threshold": 3,
+      "total_signers": 6,
+      "type": "aragon_multisig_plugin"
+    },
+    "BSC_PAUSER_SET_HOST": {
+      "address": "0xdAB627aD1163E9494d62a37643DEc8AAA5a8C3D6",
+      "chain": "bsc",
+      "deployment_block": 135877519,
+      "note": "Controls pausers for BSC_ACL_HOST",
+      "source_verified": true,
+      "type": "pauser_set"
+    },
+    "BSC_PROTOCOL_CONFIG": {
+      "address": "0xe66Ce856Eb5206237b3F5e6bC33B76aeEE05D839",
+      "chain": "bsc",
+      "source_verified": true,
+      "type": "fhevm_protocol_config"
     },
     "CIPHERTEXT_COMMITS": {
       "address": "0xd82cF70FC102028cd01acB87D0E107780ae4F41F",
@@ -199,6 +265,13 @@
       "underlying_token": "STEAKHOUSE_USDT_HIGH_YIELD_VAULT",
       "underlying_token_address": "0xbeeff07d991C04CD640DE9F15C08ba59c4FEDEb7"
     },
+    "CONFIDENTIAL_BRIDGE": {
+      "address": "0x38Ee554f5D9018e802814fD3A1EAF0BE904537C7",
+      "chain": "ethereum",
+      "deployment_block": 26484188,
+      "note": "Deployed as an empty proxy on 2026-11-24.",
+      "type": "fhevm_confidential_bridge"
+    },
     "CONFIDENTIAL_BRON": {
       "address": "0x85dE671c3bec1aDeD752c3Cea943521181C826bc",
       "chain": "ethereum",
@@ -208,6 +281,16 @@
       "symbol": "cBRON",
       "type": "confidential_wrapper",
       "underlying_token": "0xBA2C598E11eD093079cC324FCa5BbbA99F616E83"
+    },
+    "CONFIDENTIAL_EEARN": {
+      "address": "0xCB3435eB17c3E78c79DF5896462fb85DFe640cd5",
+      "chain": "ethereum",
+      "deployment_block": 26406889,
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "symbol": "ceEARN",
+      "type": "confidential_wrapper",
+      "underlying_token": "0x9be9294722f8AAd37b11a9792Be2C782182caFA2"
     },
     "CONFIDENTIAL_FAUSDE": {
       "address": "0x76A3f985315aAc9789Cb5BF8A5bb83BFF55FD5a6",
@@ -230,6 +313,26 @@
       "type": "confidential_wrapper",
       "underlying_token": "FLOWDESK_USDT_HIGH_YIELD_VAULT",
       "underlying_token_address": "0xb48C056C5608bA2Ee4cD94AF2bF4b1F25295Bd7e"
+    },
+    "CONFIDENTIAL_NOPAL": {
+      "address": "0xBf8E1DBD6564dccCCB81A23438a92794E129ECFf",
+      "chain": "ethereum",
+      "deployment_block": 26406895,
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "symbol": "cnOPAL",
+      "type": "confidential_wrapper",
+      "underlying_token": "0x119Dd7dAFf816f29D7eE47596ae5E4bdC4299165"
+    },
+    "CONFIDENTIAL_NVHOME": {
+      "address": "0xFcAbd11434e98cEDB57e4B3416189f600A509E2E",
+      "chain": "ethereum",
+      "deployment_block": 26406893,
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "symbol": "cnvHOME",
+      "type": "confidential_wrapper",
+      "underlying_token": "0xdC1C0534109e2dB74fE800c84096547541607859"
     },
     "CONFIDENTIAL_PAPY": {
       "address": "0x9ABb8f3dC2863B1F108DeD7ea41902fEF6732A8c",
@@ -263,6 +366,27 @@
       "underlying_token": "WINTERMUTE_USDC_PENDLE_LOOPING_VAULT",
       "underlying_token_address": "0x55C1B6e461a6334B567bAF0FEb5D728715446f05"
     },
+    "CONFIDENTIAL_PPLUS": {
+      "address": "0xa7B2F4C31e71E4cD95e457EcbBaF4F7710AE3D2C",
+      "chain": "ethereum",
+      "deployment_block": 26406891,
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "symbol": "cPPLUS",
+      "type": "confidential_wrapper",
+      "underlying_token": "0xbc5d3722376d44f3bC316C6EA61C9Bd553Be8CBe"
+    },
+    "CONFIDENTIAL_RE7COUSDC": {
+      "address": "0xeFA9c986810E848aB3284dE7D19884E3096CC0E0",
+      "chain": "ethereum",
+      "deployment_block": 26406897,
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "symbol": "cre7coUSDC",
+      "type": "confidential_wrapper",
+      "underlying_token": "RE7_ONDO_USDC_VAULT",
+      "underlying_token_address": "0x181E5738D593CE29CcDC91bC562D45da3c480796"
+    },
     "CONFIDENTIAL_ROXCUSDC": {
       "address": "0xB1B18Ad1F16D744c470cb6B09Cb826AfFcc9EB30",
       "chain": "ethereum",
@@ -284,6 +408,17 @@
       "type": "confidential_wrapper",
       "underlying_token": "ROCKAWAYX_USDC_HIGH_YIELD_VAULT",
       "underlying_token_address": "0xE0181090c22579B6A217f1522cbf8c9f1F0C1965"
+    },
+    "CONFIDENTIAL_SATCUSDC": {
+      "address": "0x724E28b71C689B005fC245E047487a892c68bDB2",
+      "chain": "ethereum",
+      "deployment_block": 26406887,
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "symbol": "csatcUSDC",
+      "type": "confidential_wrapper",
+      "underlying_token": "SATURN_USDC_VAULT",
+      "underlying_token_address": "0x7F876BF31089A8D13ccF8F1158Ef7bFecA2dDF94"
     },
     "CONFIDENTIAL_STEAKCUSDC": {
       "address": "0x66Bf74E96900D1a19c7070D939D124f2F565C458",
@@ -405,6 +540,17 @@
       "symbol": "cXAUt",
       "type": "confidential_wrapper",
       "underlying_token": "0x68749665FF8D2d112Fa859AA293F07A622782F38"
+    },
+    "CONFIDENTIAL_YZPRVT": {
+      "address": "0x4Ee9f7127989cACE1929217190C098b7499e8d4E",
+      "chain": "ethereum",
+      "deployment_block": 26406885,
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "symbol": "cyzPRVT",
+      "type": "confidential_wrapper",
+      "underlying_token": "YUZU_YZPRVT_VAULT",
+      "underlying_token_address": "0xC15bBF1Ad6129859628d06115a64581006EC62aC"
     },
     "CONFIDENTIAL_ZAMA": {
       "address": "0x80CB147Fd86dC6dEe3Eee7e4Cee33d1397d98071",
@@ -542,15 +688,6 @@
       "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
       "type": "layerzero_oapp_sender"
     },
-    "GOVERNANCE_OAPP_SENDER_TO_POLYGON": {
-      "address": "0x8d3FbB9FB34E5dF40A293C2aA4ea49634e340935",
-      "chain": "ethereum",
-      "delegate": "PROTOCOL_DAO",
-      "delegate_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
-      "type": "layerzero_oapp_sender"
-    },
     "HCU_LIMIT": {
       "address": "0x3b4da65e45Fda2CAa0285A735ab4361a44F171E2",
       "chain": "ethereum",
@@ -600,6 +737,69 @@
       "address": "0x055d9FD50a612A9027716ec8db663E7D68562468",
       "chain": "gateway",
       "type": "gateway_multichain_acl"
+    },
+    "NUVA_HOME_DEPOSIT_VAULT_BATCHER": {
+      "address": "0x5e17f16E4809Cff7b9EF5F675E5310f9231d8EEb",
+      "chain": "ethereum",
+      "note": "Deposit vault batcher (nuva-home). Batches confidential assets into the nuva-home vault. Deploy block 26407048.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "NUVA_HOME_REDEEM_VAULT_BATCHER_1": {
+      "address": "0xF9Dbd6E545e727B1116c6846B1c720356b851fe6",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (nuva-home). Batches confidential share redemptions from the nuva-home vault. Rotation 1 of 6.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "NUVA_HOME_REDEEM_VAULT_BATCHER_2": {
+      "address": "0x64a9dC239E9CE46dCA1da491279a6a0C29339460",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (nuva-home). Batches confidential share redemptions from the nuva-home vault. Rotation 2 of 6.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "NUVA_HOME_REDEEM_VAULT_BATCHER_3": {
+      "address": "0xAD75E4e9BCCFCDc93927D293E927B6D50c260EE2",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (nuva-home). Batches confidential share redemptions from the nuva-home vault. Rotation 3 of 6.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "NUVA_HOME_REDEEM_VAULT_BATCHER_4": {
+      "address": "0x8dFE239a7a4e0A5315786c3dF92CB0a1aB1D0858",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (nuva-home). Batches confidential share redemptions from the nuva-home vault. Rotation 4 of 6.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "NUVA_HOME_REDEEM_VAULT_BATCHER_5": {
+      "address": "0xD551180EA53DA0bE7647B5b57fF011E16534c071",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (nuva-home). Batches confidential share redemptions from the nuva-home vault. Rotation 5 of 6.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "NUVA_HOME_REDEEM_VAULT_BATCHER_6": {
+      "address": "0xd274f32c9133B794ffE1849f1a9B8d0Ad58Ea04f",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (nuva-home). Batches confidential share redemptions from the nuva-home vault. Rotation 6 of 6.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "NUVA_HOME_VAULT": {
+      "address": "0x5415a15Fa701B857E51F609B4449f7E0e9e708dB",
+      "chain": "ethereum",
+      "note": "Vault of the nuva-home confidential vault: the vault batchers deposit into it and redeem from it.",
+      "type": "nuva_home_vault",
+      "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "OPERATOR_REWARDER_ARTIFACT_COPROCESSOR": {
       "address": "0x661305a9b15691d05B2238404949fE164eA4ca75",
@@ -877,49 +1077,73 @@
       "note": "Controls pauser role on ZAMA_TOKEN",
       "type": "pauser_set_wrapper"
     },
+    "PLUME_OPAL_DEPOSIT_VAULT_BATCHER": {
+      "address": "0xe498783A298b4F24b6Fc5779F0BAF3E89D83C941",
+      "chain": "ethereum",
+      "note": "Deposit vault batcher (nest). Batches confidential assets into the plume-opal vault. Deploy block 26441629.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "PLUME_OPAL_REDEEM_VAULT_BATCHER_1": {
+      "address": "0x75554e2aa9892a506fbb1FcFc61E65Fd609e19Da",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (nest). Batches confidential share redemptions from the plume-opal vault. Rotation 1 of 2.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "PLUME_OPAL_REDEEM_VAULT_BATCHER_2": {
+      "address": "0x24EDE95bEBfFbea9C44240a01Ce0552E9388f990",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (nest). Batches confidential share redemptions from the plume-opal vault. Rotation 2 of 2.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "PLUME_OPAL_VAULT": {
+      "address": "0xD258029cF5a177e3306E09Fbea63424543a505c0",
+      "chain": "ethereum",
+      "note": "Vault of the plume-opal confidential vault: the vault batchers deposit into it and redeem from it.",
+      "type": "nest_vault",
+      "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
     "POLYGON_ACL_HOST": {
       "address": "0x6737F17e31cf26a1b62fb0362acC5a16CB156F49",
       "chain": "polygon",
+      "owner": "POLYGON_DAO",
+      "owner_address": "0x5765618096d7Ac414583b43007115Da5c7e7FE27",
       "type": "fhevm_acl"
     },
-    "POLYGON_ADMIN_MODULE": {
-      "address": "0x826106E9428460449d35F724F7098d0a67369AE2",
+    "POLYGON_CONFIDENTIAL_BRIDGE": {
+      "address": "0xd3c8B70A343d8C4F5C688CF74853c73A9e124bff",
       "chain": "polygon",
-      "type": "admin_module"
+      "deployment_block": 97873681,
+      "note": "Deployed as an empty proxy on 2026-11-24.",
+      "type": "fhevm_confidential_bridge"
     },
     "POLYGON_CONFIDENTIAL_USDC": {
       "address": "0xbC8d2F447d16A3a28B554C684659177245CEd8E3",
       "chain": "polygon",
       "deployment_block": 92381880,
       "note": "The underlying token is the native USDC polygon token, not the bridged one",
-      "owner": "POLYGON_GOVERNANCE_SAFE",
-      "owner_address": "0xeF0645fE2f53aE04d750d5C578BbDAd6cE5Afe55",
+      "owner": "POLYGON_DAO",
+      "owner_address": "0x5765618096d7Ac414583b43007115Da5c7e7FE27",
       "symbol": "cUSDC",
       "type": "confidential_wrapper",
       "underlying_token": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359"
+    },
+    "POLYGON_DAO": {
+      "address": "0x5765618096d7Ac414583b43007115Da5c7e7FE27",
+      "app": "https://app.aragon.org/dao/polygon-mainnet/0x5765618096d7Ac414583b43007115Da5c7e7FE27/",
+      "chain": "polygon",
+      "note": "Aragon governance DAO on Polygon.",
+      "type": "aragon_dao"
     },
     "POLYGON_FHEVM_EXECUTOR": {
       "address": "0xAB0075E77fe06083f52bdf10e2ccDB3712483057",
       "chain": "polygon",
       "type": "fhevm_executor"
-    },
-    "POLYGON_GOVERNANCE_OAPP_RECEIVER": {
-      "address": "0xA12CC123ba206d4031D1c7f6223D1C2Ec249f4f3",
-      "chain": "polygon",
-      "delegate": "POLYGON_GOVERNANCE_SAFE",
-      "delegate_address": "0xeF0645fE2f53aE04d750d5C578BbDAd6cE5Afe55",
-      "owner": "POLYGON_GOVERNANCE_SAFE",
-      "owner_address": "0xeF0645fE2f53aE04d750d5C578BbDAd6cE5Afe55",
-      "type": "layerzero_oapp_receiver"
-    },
-    "POLYGON_GOVERNANCE_SAFE": {
-      "address": "0xeF0645fE2f53aE04d750d5C578BbDAd6cE5Afe55",
-      "app": "https://app.safe.global/home?safe=matic:0xeF0645fE2f53aE04d750d5C578BbDAd6cE5Afe55",
-      "chain": "polygon",
-      "note": "Governance address that holds ownership of the protocol contracts on Polygon.",
-      "threshold": 9,
-      "total_signers": 17,
-      "type": "gnosis_safe"
     },
     "POLYGON_HCU_LIMIT": {
       "address": "0x226cf23556E59e3284c3c7705868478746D338af",
@@ -936,6 +1160,14 @@
       "chain": "polygon",
       "type": "fhevm_kms_verifier"
     },
+    "POLYGON_MULTISIG": {
+      "address": "0x316F87F46041AADf1C481a1d13D3229606EF4365",
+      "chain": "polygon",
+      "note": "Has execution permission on POLYGON_DAO.",
+      "threshold": 3,
+      "total_signers": 6,
+      "type": "aragon_multisig_plugin"
+    },
     "POLYGON_PAUSER_SET_HOST": {
       "address": "0x96901aEaf7d2Aa81FaC70218c011fbe96E21640d",
       "chain": "polygon",
@@ -951,8 +1183,8 @@
     "POLYGON_TOKEN_WRAPPER_REGISTRY": {
       "address": "0xc8908569868758dAF814B5a8b96bBc44D1653d54",
       "chain": "polygon",
-      "owner": "POLYGON_GOVERNANCE_SAFE",
-      "owner_address": "0xeF0645fE2f53aE04d750d5C578BbDAd6cE5Afe55",
+      "owner": "POLYGON_DAO",
+      "owner_address": "0x5765618096d7Ac414583b43007115Da5c7e7FE27",
       "type": "token_wrapper_registry"
     },
     "PROTOCOL_CONFIG": {
@@ -997,6 +1229,41 @@
       "reward_rate": "10.46 tok/s",
       "role": "kms",
       "type": "protocol_staking"
+    },
+    "RE7_ONDO_USDC_DEPOSIT_VAULT_BATCHER": {
+      "address": "0xc6C2682Bb5424b0e717d59D13cAd6A24eD183595",
+      "chain": "ethereum",
+      "note": "Deposit vault batcher (erc4626). Batches confidential assets into the re7-ondo-usdc vault. Deploy block 26407074.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "RE7_ONDO_USDC_REDEEM_VAULT_BATCHER": {
+      "address": "0xC00dfeB2aC86128282947336FE81c4a924C6B522",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (erc4626). Batches confidential share redemptions from the re7-ondo-usdc vault.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "RE7_ONDO_USDC_VAULT": {
+      "address": "0x181E5738D593CE29CcDC91bC562D45da3c480796",
+      "chain": "ethereum",
+      "note": "Vault of the re7-ondo-usdc confidential vault: the vault batchers deposit into it and redeem from it.",
+      "type": "erc4626_vault",
+      "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    "RE7_ONDO_USDC_WHITELIST_SEND_ASSETS_GATE": {
+      "address": "0x41D105e98Ac63F19915d26Adb1160866f7A40D93",
+      "chain": "ethereum",
+      "note": "WhitelistSendAssetsGate on the re7-ondo-usdc vault: only listed addresses send it assets.",
+      "type": "whitelist_gate"
+    },
+    "REWARD_AIRDROP_FACTORY": {
+      "address": "0x3c6a7Ae9f03a7c2c30938bae94a75491027d470C",
+      "chain": "ethereum",
+      "note": "Reward airdrop factory. Creates the confidential Merkl reward airdrops.",
+      "type": "reward_airdrop_factory"
     },
     "ROCKAWAYX_USDC_HIGH_YIELD_DEPOSIT_VAULT_BATCHER": {
       "address": "0x2dEAFB36F3B118d434CDE4708e8350eae918724d",
@@ -1053,12 +1320,41 @@
       "source_verified": true,
       "type": "whitelist_gate"
     },
+    "SATURN_USDC_DEPOSIT_VAULT_BATCHER": {
+      "address": "0x2Eb076e4E5b50e567Bc10cBFEb7A319268437b14",
+      "chain": "ethereum",
+      "note": "Deposit vault batcher (erc4626). Batches confidential assets into the saturn-usdc vault. Deploy block 26407089.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "SATURN_USDC_REDEEM_VAULT_BATCHER": {
+      "address": "0x6E9820dE87a378D4062C88E181Cf3CF3146Cb17b",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (erc4626). Batches confidential share redemptions from the saturn-usdc vault.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "SATURN_USDC_VAULT": {
+      "address": "0x7F876BF31089A8D13ccF8F1158Ef7bFecA2dDF94",
+      "chain": "ethereum",
+      "note": "Vault of the saturn-usdc confidential vault: the vault batchers deposit into it and redeem from it.",
+      "type": "erc4626_vault",
+      "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
+    "SATURN_USDC_WHITELIST_SEND_ASSETS_GATE": {
+      "address": "0x6C20e82999854BCa3057f8f6B4f4D3514fB7CD6C",
+      "chain": "ethereum",
+      "note": "WhitelistSendAssetsGate on the saturn-usdc vault: only listed addresses send it assets.",
+      "type": "whitelist_gate"
+    },
     "SETUP_MULTISIG": {
       "address": "0xBc860b6a4C860C5424B84A056E53ACFb2C99a38F",
       "chain": "ethereum",
       "note": "Has execution permission on PROTOCOL_DAO",
       "threshold": 3,
-      "total_signers": 5,
+      "total_signers": 6,
       "type": "aragon_multisig_plugin"
     },
     "SOLANA_OFT_SQUADS_VAULT_ID": {
@@ -1363,6 +1659,53 @@
       "type": "erc4626_vault",
       "underlying_token": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
     },
+    "YUZU_YZPRVT_DEPOSIT_VAULT_BATCHER": {
+      "address": "0x480218D6DcAf949EBe2C1c00298F1F4fF825Dd17",
+      "chain": "ethereum",
+      "note": "Deposit vault batcher (yuzu). Batches confidential assets into the yuzu-yzprvt vault. Deploy block 26407102.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "YUZU_YZPRVT_REDEEM_VAULT_BATCHER_1": {
+      "address": "0x245B57e81222c3B49f7c7c2546275b31aEB34228",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (yuzu). Batches confidential share redemptions from the yuzu-yzprvt vault. Rotation 1 of 4.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "YUZU_YZPRVT_REDEEM_VAULT_BATCHER_2": {
+      "address": "0x508874D8fA085f46434CEF344c85030893c923E3",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (yuzu). Batches confidential share redemptions from the yuzu-yzprvt vault. Rotation 2 of 4.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "YUZU_YZPRVT_REDEEM_VAULT_BATCHER_3": {
+      "address": "0xe7326eC1aDBf1DcbBc89eAACEcEc1B5276C16594",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (yuzu). Batches confidential share redemptions from the yuzu-yzprvt vault. Rotation 3 of 4.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "YUZU_YZPRVT_REDEEM_VAULT_BATCHER_4": {
+      "address": "0x174d8cc703E7EA265EE1eba7b38a0b6419F5d61f",
+      "chain": "ethereum",
+      "note": "Redeem vault batcher (yuzu). Batches confidential share redemptions from the yuzu-yzprvt vault. Rotation 4 of 4.",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "type": "vault_batcher"
+    },
+    "YUZU_YZPRVT_VAULT": {
+      "address": "0xC15bBF1Ad6129859628d06115a64581006EC62aC",
+      "chain": "ethereum",
+      "note": "Vault of the yuzu-yzprvt confidential vault: the vault batchers deposit into it and redeem from it.",
+      "type": "yuzu_vault",
+      "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+    },
     "ZAMA_OFT_ADAPTER": {
       "address": "0xa798B04149e7a61cc95B7D114AD420e8969eA268",
       "chain": "ethereum",
@@ -1557,22 +1900,6 @@
       ],
       "optional_threshold": 2,
       "pathway": "Ethereum -> HyperEVM",
-      "required_dvns": [
-        "LayerZero Labs"
-      ]
-    },
-    {
-      "a_chain": "ethereum",
-      "a_to_b_confirmations": 15,
-      "b_chain": "polygon",
-      "b_to_a_confirmations": 120,
-      "optional_dvns": [
-        "Nethermind",
-        "Luganodes",
-        "P2P"
-      ],
-      "optional_threshold": 2,
-      "pathway": "Ethereum -> Polygon",
       "required_dvns": [
         "LayerZero Labs"
       ]
