@@ -1,15 +1,17 @@
 {
-  "git_source_commit": "0380ae7cd17cddfb8f985b524a78bb3a2d95f93d",
-  "generated_at": "2026-12-11T13:21:24.185Z",
+  "git_source_commit": "2324e0bb74a82a18b24b72cd5e374fc64c4b43de",
+  "generated_at": "2026-12-11T16:36:12.758Z",
   "files_sha256sum": {
     "files_gb/.gitbook.yaml": "0f5addf71643ef2ff35baa101f32fd26e259ee9e643dc626906780f3ec90199c",
-    "files_gb/mainnet.md": "67b2b4706b81f2d8fa2bf0952287c243fcee3ec35eb7433266ff4e3a46d88630",
-    "files_gb/README.md": "a93259349c817c42ee1636cba822da98aae987fb579c361a4b199b98d0905f30",
-    "files_gb/SUMMARY.md": "dd639f94f6c258ef33c4ddb84f42c8ef0b28b7f78d651e41361c0212b2156d65",
-    "files_gb/testnet.md": "2021c724db01c366f215e6ad321fb68ec44656469a0e916e36ee3c45447c73bb",
-    "mainnet.json": "b1cb92be976ddc2e577397d7ebc861bbe08d18a647b49783f14bdc9520cd8fae",
-    "mainnet.md": "67b2b4706b81f2d8fa2bf0952287c243fcee3ec35eb7433266ff4e3a46d88630",
-    "testnet.json": "849c960ccca249fb4ac1a4bdc7e1af3e84aa2b2200c7a5a829c5bd9051002123",
-    "testnet.md": "2021c724db01c366f215e6ad321fb68ec44656469a0e916e36ee3c45447c73bb"
+    "files_gb/mainnet-product.md": "44f72d9a5f0e193fbc26f1bfdb5f6eafd5aafc82d610d5e7e08022c87b0384ba",
+    "files_gb/mainnet-protocol.md": "9741f9446daba610ace7c4f7317a1e11f0af626f863c86b72664180f2fee53fd",
+    "files_gb/README.md": "8dbfee40a12f86ee4ec8252083087aed830ce6039484b6ac820ca06c76214961",
+    "files_gb/SUMMARY.md": "73aa4a4cbfae315abcc2037a9e545f4b5ab486ca7dea57b5d34db783c983e43a",
+    "files_gb/testnet-product.md": "9d5c7c88e395a9825da43b5a7ce8c0cb0772c05d84c060e6d82e8946d13bd47a",
+    "files_gb/testnet-protocol.md": "65df8f8379243995025e12e86e64f8143b0db29bd3298428d128d4be49a68f75",
+    "mainnet.json": "7ce50d4a2f6036be32b82ee1977237ef85fde7984a3aa0672150aa953c63e4df",
+    "mainnet.md": "1b8d8a44bd13eb64182f046a1dc6cb1d076e669e077351a61a7e23c4221e744e",
+    "testnet.json": "cee81c3b4b485b9701994c26ae29f80e3073fa1ccb25c64a7bb8f921b178ed4a",
+    "testnet.md": "e08a65795d5b2769ca8d8b06d95d6efa87df03093890a4c8d96e15fbfa8b0870"
   }
 }
