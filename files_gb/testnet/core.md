@@ -1,8 +1,6 @@
-# Testnet protocol addresses
+# Testnet core contracts
 
-> Generated from the Zama Protocol registry. **Do not edit by hand** — see `README.md`.
-
-Protocol addresses on testnet: the FHEVM host and Gateway contracts, the ZAMA token and its bridges, staking, governance, pausing and fees.
+Core contracts on testnet: the FHEVM host and Gateway contracts, the ZAMA token and its bridges, staking, governance, pausing and fees.
 
 ## BSC Testnet
 

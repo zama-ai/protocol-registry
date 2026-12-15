@@ -4,10 +4,10 @@
 
 ## Mainnet
 
-* [Protocol addresses](mainnet-protocol.md)
-* [Product addresses](mainnet-product.md)
+* [Core contracts](mainnet/core.md)
+* [Apps & tokens](mainnet/apps.md)
 
 ## Testnet
 
-* [Protocol addresses](testnet-protocol.md)
-* [Product addresses](testnet-product.md)
+* [Core contracts](testnet/core.md)
+* [Apps & tokens](testnet/apps.md)

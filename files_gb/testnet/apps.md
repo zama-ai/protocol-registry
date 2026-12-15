@@ -1,8 +1,6 @@
-# Testnet product addresses
+# Testnet apps & tokens
 
-> Generated from the Zama Protocol registry. **Do not edit by hand** — see `README.md`.
-
-Product addresses on testnet: the confidential tokens and their registry, confidential vaults, confidential swaps and rewards.
+Apps & tokens on testnet: the confidential tokens and their registry, confidential vaults, confidential swaps and rewards.
 
 ## BSC Testnet
 

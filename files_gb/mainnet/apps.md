@@ -1,8 +1,6 @@
-# Mainnet product addresses
+# Mainnet apps & tokens
 
-> Generated from the Zama Protocol registry. **Do not edit by hand** — see `README.md`.
-
-Product addresses on mainnet: the confidential tokens and their registry, confidential vaults, confidential swaps and rewards.
+Apps & tokens on mainnet: the confidential tokens and their registry, confidential vaults, confidential swaps and rewards.
 
 ## Ethereum
 
