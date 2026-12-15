@@ -1,12 +1,12 @@
 {
-  "git_source_commit": "161679da39a07f11e20bb8e7691a6fe7c751b8f1",
-  "generated_at": "2026-12-15T13:00:34.635Z",
+  "git_source_commit": "bee4771e3af70aef2183a88aaedbe644b9bb38f8",
+  "generated_at": "2026-12-15T19:11:00.703Z",
   "files_sha256sum": {
     "files_gb/.gitbook.yaml": "0f5addf71643ef2ff35baa101f32fd26e259ee9e643dc626906780f3ec90199c",
     "files_gb/mainnet/apps.md": "12e330e2b67d3860160883dbdc82c3013f137964c1a9103cda66df912567c25b",
     "files_gb/mainnet/core.md": "fe414bec27c68255188d9f98da3de6e0bcc582235559e90fff9df4c94336b837",
-    "files_gb/README.md": "523deda5e165c4de2acf153f65af443933a05f4b8f00c5e1feeba37d2b31cc29",
-    "files_gb/SUMMARY.md": "bdc94e7eea9ce307a16db2826fb56a2a957b047afb0d8fe8af6f67905618dd57",
+    "files_gb/README.md": "a48e163a9ace57e6f01cb18d3125e25caba8ee76ffac10843b6e10a73f714989",
+    "files_gb/SUMMARY.md": "a467e9ea7a2ef50b7e60e761a6211e139af32039cc35dd7082dda3c643a8f02f",
     "files_gb/testnet/apps.md": "c6030235b8a7aac3f34bd0152c3856f1c800a1030385761d6f544116fcd33855",
     "files_gb/testnet/core.md": "aeae3dfef337f81fdd3a87dbfc3ee0e6cb0e8f21466a5675ec7f725358af1d0d",
     "mainnet.json": "7ce50d4a2f6036be32b82ee1977237ef85fde7984a3aa0672150aa953c63e4df",

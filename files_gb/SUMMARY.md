@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Addresses](README.md)
+* [Contract addresses](README.md)
 
 ## Mainnet
 

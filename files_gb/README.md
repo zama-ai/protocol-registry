@@ -1,6 +1,6 @@
-# Addresses
+# Contract addresses
 
-Contract addresses for the Zama Protocol.
+The deployed contracts of the Zama Protocol, by network.
 
 Core contracts are the FHEVM host and Gateway contracts, the ZAMA token and its bridges, staking, governance, pausing and fees. Apps & tokens are the confidential tokens and their registry, confidential vaults, confidential swaps and rewards.
 
