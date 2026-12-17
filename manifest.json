@@ -1,17 +1,21 @@
 {
-  "git_source_commit": "bee4771e3af70aef2183a88aaedbe644b9bb38f8",
-  "generated_at": "2026-12-15T19:11:00.703Z",
+  "git_source_commit": "1d9aa16e9b3d974278433ee3f913f87255aea2a0",
+  "generated_at": "2026-12-17T18:27:05.133Z",
   "files_sha256sum": {
     "files_gb/.gitbook.yaml": "0f5addf71643ef2ff35baa101f32fd26e259ee9e643dc626906780f3ec90199c",
-    "files_gb/mainnet/apps.md": "12e330e2b67d3860160883dbdc82c3013f137964c1a9103cda66df912567c25b",
+    "files_gb/mainnet/apps.md": "1dcbb8554ef70acb4944e70ddf532b1a8e230ee544af5255ca6491d57c24b21d",
     "files_gb/mainnet/core.md": "fe414bec27c68255188d9f98da3de6e0bcc582235559e90fff9df4c94336b837",
     "files_gb/README.md": "a48e163a9ace57e6f01cb18d3125e25caba8ee76ffac10843b6e10a73f714989",
     "files_gb/SUMMARY.md": "a467e9ea7a2ef50b7e60e761a6211e139af32039cc35dd7082dda3c643a8f02f",
-    "files_gb/testnet/apps.md": "c6030235b8a7aac3f34bd0152c3856f1c800a1030385761d6f544116fcd33855",
+    "files_gb/testnet/apps.md": "2d477454bfe27bd8c07deafe312fdf531c71ca317430557b2eb42171d9fa303b",
     "files_gb/testnet/core.md": "aeae3dfef337f81fdd3a87dbfc3ee0e6cb0e8f21466a5675ec7f725358af1d0d",
-    "mainnet.json": "7ce50d4a2f6036be32b82ee1977237ef85fde7984a3aa0672150aa953c63e4df",
+    "mainnet.json": "dc7f93fe73a9390ec71d5799c099776cbe16759d61a3e8cae9c117c5f9093fdd",
     "mainnet.md": "1b8d8a44bd13eb64182f046a1dc6cb1d076e669e077351a61a7e23c4221e744e",
-    "testnet.json": "0c0afe09bdad457d3925c91b8c2f9abdca63972c4e8415963da9054d1ab9ac9c",
-    "testnet.md": "7b002942334a8a749cf78678333f5f53f04388c9abaf3efe6875ad9408b76ab7"
+    "testnet.json": "e3f09520bc6c8f72103eef732dfbf0c8f01741de3066b4a8fbe27ec00a22c39a",
+    "testnet.md": "7b002942334a8a749cf78678333f5f53f04388c9abaf3efe6875ad9408b76ab7",
+    "tokenlist/bsc_testnet.tokenlist.json": "e9ddfa76f3e09376e7501ef28e12a2f1a3b53b528e128d962a607bbf31d97cc8",
+    "tokenlist/ethereum_sepolia.tokenlist.json": "277937cf28b14cec79b1045a8996e3f67b7fa7330a8a5bd006110590a051b3fb",
+    "tokenlist/ethereum.tokenlist.json": "98af680b7a6996748ad14d832f4e339e406ba15804d699bcd33826c3407abb21",
+    "tokenlist/polygon.tokenlist.json": "332ab37861fff2755fabc3d460c53145dbd19e885f3336eb6690b7a8f9e15a06"
   }
 }

@@ -198,6 +198,7 @@
     "CONFIDENTIAL_ARMCWBTC": {
       "address": "0xF921A5B0634f4236B21A4e948317abf9a2E86B6f",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25955762,
       "domain": "product",
       "name": "Confidential armcWBTC",
@@ -211,6 +212,7 @@
     "CONFIDENTIAL_ARMUSDCP": {
       "address": "0x2ebBd099f66b0ca94DD82B4c06fe3eEf6AFf853c",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25955908,
       "domain": "product",
       "name": "Confidential armUSDCp",
@@ -224,6 +226,7 @@
     "CONFIDENTIAL_ARMUSDCS": {
       "address": "0x77F8207ee451441336538bA07a2F425780dED8DB",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25955963,
       "domain": "product",
       "name": "Confidential armUSDCs",
@@ -237,6 +240,7 @@
     "CONFIDENTIAL_ARMUSDTP": {
       "address": "0x63a60aCC304b84eF829b263f28e7b636Bf77d45A",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25956122,
       "domain": "product",
       "name": "Confidential armUSDTp",
@@ -250,6 +254,7 @@
     "CONFIDENTIAL_ARMUSDTS": {
       "address": "0xbaC6DeDf2C10D6D381F9DBd9EFd69D93FfCef50B",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25955861,
       "domain": "product",
       "name": "Confidential armUSDTs",
@@ -263,6 +268,7 @@
     "CONFIDENTIAL_AUSD": {
       "address": "0xEa9A15A29DD180c40442142CaeEfC491d37bfDB2",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25955573,
       "domain": "product",
       "name": "Confidential AUSD",
@@ -275,6 +281,7 @@
     "CONFIDENTIAL_BBQTGBP": {
       "address": "0xBA4cFF6ED6F7Cb2A58776dECa4E984b498446762",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25244762,
       "domain": "product",
       "name": "Confidential bbqTGBP",
@@ -288,6 +295,7 @@
     "CONFIDENTIAL_BBQUSDC": {
       "address": "0x501b014f86a73A7199E00cB31C0e9565Ac51e51B",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25956100,
       "domain": "product",
       "name": "Confidential bbqUSDC",
@@ -301,6 +309,7 @@
     "CONFIDENTIAL_BBQUSDT": {
       "address": "0x80Ae7dbCe3c1696d3eeD04Ec8348c3C432322273",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25956070,
       "domain": "product",
       "name": "Confidential bbqUSDT",
@@ -322,6 +331,7 @@
     "CONFIDENTIAL_BRON": {
       "address": "0x85dE671c3bec1aDeD752c3Cea943521181C826bc",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 24096700,
       "domain": "product",
       "name": "Confidential BRON",
@@ -334,6 +344,7 @@
     "CONFIDENTIAL_EEARN": {
       "address": "0xCB3435eB17c3E78c79DF5896462fb85DFe640cd5",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 26406889,
       "domain": "product",
       "name": "Confidential eEARN",
@@ -346,6 +357,7 @@
     "CONFIDENTIAL_FAUSDE": {
       "address": "0x76A3f985315aAc9789Cb5BF8A5bb83BFF55FD5a6",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25955712,
       "domain": "product",
       "name": "Confidential fAUSDe",
@@ -359,6 +371,7 @@
     "CONFIDENTIAL_FCUSDT": {
       "address": "0xA28A369Df348ac232E4DAF7B0Ef90280d8707D7F",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25975670,
       "domain": "product",
       "name": "Confidential fcUSDT",
@@ -372,6 +385,7 @@
     "CONFIDENTIAL_NOPAL": {
       "address": "0xBf8E1DBD6564dccCCB81A23438a92794E129ECFf",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 26406895,
       "domain": "product",
       "name": "Confidential nOPAL",
@@ -386,6 +400,7 @@
     "CONFIDENTIAL_NVHOME": {
       "address": "0xFcAbd11434e98cEDB57e4B3416189f600A509E2E",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 26406893,
       "domain": "product",
       "name": "Confidential nvHOME",
@@ -400,6 +415,7 @@
     "CONFIDENTIAL_PAPY": {
       "address": "0x9ABb8f3dC2863B1F108DeD7ea41902fEF6732A8c",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25956010,
       "domain": "product",
       "name": "Confidential PAPY",
@@ -413,6 +429,7 @@
     "CONFIDENTIAL_PENDLE": {
       "address": "0x8900123F7e17709C1D80eda1E611A9503Cf1B3df",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25955928,
       "domain": "product",
       "name": "Confidential PENDLE",
@@ -425,6 +442,7 @@
     "CONFIDENTIAL_PENDLEUSDC": {
       "address": "0xb6e5299fc56053DD5440104Fd6Fd2A3CD064edbC",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25955887,
       "domain": "product",
       "name": "Confidential pendleUSDC",
@@ -438,6 +456,7 @@
     "CONFIDENTIAL_PPLUS": {
       "address": "0xa7B2F4C31e71E4cD95e457EcbBaF4F7710AE3D2C",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 26406891,
       "domain": "product",
       "name": "Confidential PPLUS",
@@ -450,6 +469,7 @@
     "CONFIDENTIAL_RE7COUSDC": {
       "address": "0xeFA9c986810E848aB3284dE7D19884E3096CC0E0",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 26406897,
       "domain": "product",
       "name": "Confidential re7coUSDC",
@@ -463,6 +483,7 @@
     "CONFIDENTIAL_ROXCUSDC": {
       "address": "0xB1B18Ad1F16D744c470cb6B09Cb826AfFcc9EB30",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25956174,
       "domain": "product",
       "name": "Confidential roxcUSDC",
@@ -476,6 +497,7 @@
     "CONFIDENTIAL_ROXUSDCY": {
       "address": "0x4FCCF8046FB7FB7AB76321BD39C27453e396B88f",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25956208,
       "domain": "product",
       "name": "Confidential roxUSDCy",
@@ -489,6 +511,7 @@
     "CONFIDENTIAL_SATCUSDC": {
       "address": "0x724E28b71C689B005fC245E047487a892c68bDB2",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 26406887,
       "domain": "product",
       "name": "Confidential satcUSDC",
@@ -502,6 +525,7 @@
     "CONFIDENTIAL_STEAKCUSDC": {
       "address": "0x66Bf74E96900D1a19c7070D939D124f2F565C458",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25352089,
       "domain": "product",
       "name": "Confidential steakcUSDC",
@@ -515,6 +539,7 @@
     "CONFIDENTIAL_STEAKUSDT": {
       "address": "0x1F6A937119c0c34Db0a2c4F000386a3BfD4A9e73",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25956032,
       "domain": "product",
       "name": "Confidential steakUSDT",
@@ -529,6 +554,7 @@
       "address": "0x8Fe22dC7e624c02b1805d41E09741490E1018C01",
       "admin_role": "0x31bBD7a242A38372DE92CA304fE29C12C90A382C",
       "chain": "ethereum",
+      "compliance_address": "0x9b828219ad863491eb9b5225aE2d133eEDEa9B71",
       "deployment_block": 25960480,
       "domain": "product",
       "name": "Confidential Swap",
@@ -538,6 +564,7 @@
     "CONFIDENTIAL_TGBP": {
       "address": "0xa873750ccBafD5ec7Dd13bfD5237d7129832eDD9",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 24117438,
       "domain": "product",
       "name": "Confidential tGBP",
@@ -550,6 +577,7 @@
     "CONFIDENTIAL_USDC": {
       "address": "0xe978F22157048E5DB8E5d07971376e86671672B2",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 24096697,
       "domain": "product",
       "name": "Confidential USDC",
@@ -562,6 +590,7 @@
     "CONFIDENTIAL_USDT": {
       "address": "0xAe0207C757Aa2B4019Ad96edD0092ddc63EF0c50",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 24096698,
       "domain": "product",
       "name": "Confidential USDT",
@@ -574,6 +603,7 @@
     "CONFIDENTIAL_WBTC": {
       "address": "0xd86aE89C089B380f064Fe01899B4071F1eb6Bb3d",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 25955687,
       "domain": "product",
       "name": "Confidential WBTC",
@@ -586,6 +616,7 @@
     "CONFIDENTIAL_WETH": {
       "address": "0xda9396b82634Ea99243cE51258B6A5Ae512D4893",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 24096699,
       "domain": "product",
       "name": "Confidential WETH",
@@ -647,6 +678,7 @@
     "CONFIDENTIAL_XAUT": {
       "address": "0x73cc9aF9d6BEFdb3c3fAf8a5E8c05Cb95FdaEEf1",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 24541690,
       "domain": "product",
       "name": "Confidential XAUt",
@@ -659,6 +691,7 @@
     "CONFIDENTIAL_YZPRVT": {
       "address": "0x4Ee9f7127989cACE1929217190C098b7499e8d4E",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 26406885,
       "domain": "product",
       "name": "Confidential yzPRVT",
@@ -672,6 +705,7 @@
     "CONFIDENTIAL_ZAMA": {
       "address": "0x80CB147Fd86dC6dEe3Eee7e4Cee33d1397d98071",
       "chain": "ethereum",
+      "decimals": 6,
       "deployment_block": 24096701,
       "domain": "product",
       "name": "Confidential ZAMA",
@@ -1393,6 +1427,7 @@
     "POLYGON_CONFIDENTIAL_USDC": {
       "address": "0xbC8d2F447d16A3a28B554C684659177245CEd8E3",
       "chain": "polygon",
+      "decimals": 6,
       "deployment_block": 92381880,
       "domain": "product",
       "name": "Confidential USDC",

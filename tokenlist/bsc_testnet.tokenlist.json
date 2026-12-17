@@ -1,0 +1,39 @@
+{
+  "keywords": [
+    "zama",
+    "confidential",
+    "bsc testnet"
+  ],
+  "name": "Zama Confidential Tokens",
+  "tags": {
+    "base": {
+      "description": "Confidential wrapper of an ERC20 token",
+      "name": "Base token"
+    },
+    "vaultshare": {
+      "description": "Confidential wrapper of a vault share token",
+      "name": "Vault share"
+    }
+  },
+  "timestamp": "2026-12-14T22:10:51Z",
+  "tokens": [
+    {
+      "address": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+      "chainId": 97,
+      "decimals": 6,
+      "extensions": {
+        "underlying": "0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC"
+      },
+      "name": "Confidential USDC (Mock)",
+      "symbol": "cUSDCMock",
+      "tags": [
+        "base"
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}

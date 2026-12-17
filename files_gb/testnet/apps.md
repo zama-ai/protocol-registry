@@ -259,6 +259,7 @@ Apps & tokens on testnet: the confidential tokens and their registry, confidenti
 | Contract | Address |
 | -------- | ------- |
 | Confidential Swap | [`0xab86445f72A64A99C8d248dcE004915B45C88e20`](https://eth-sepolia.blockscout.com/address/0xab86445f72A64A99C8d248dcE004915B45C88e20) |
+| Confidential Swap compliance address | [`0xca4AAcE42e1B0D846E2564C910A1DE78Cea7Ad26`](https://eth-sepolia.blockscout.com/address/0xca4AAcE42e1B0D846E2564C910A1DE78Cea7Ad26) |
 
 ## Polygon Amoy
 

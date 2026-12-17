@@ -1,0 +1,39 @@
+{
+  "keywords": [
+    "zama",
+    "confidential",
+    "polygon"
+  ],
+  "name": "Zama Confidential Tokens",
+  "tags": {
+    "base": {
+      "description": "Confidential wrapper of an ERC20 token",
+      "name": "Base token"
+    },
+    "vaultshare": {
+      "description": "Confidential wrapper of a vault share token",
+      "name": "Vault share"
+    }
+  },
+  "timestamp": "2026-12-14T22:10:51Z",
+  "tokens": [
+    {
+      "address": "0xbC8d2F447d16A3a28B554C684659177245CEd8E3",
+      "chainId": 137,
+      "decimals": 6,
+      "extensions": {
+        "underlying": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359"
+      },
+      "name": "Confidential USDC",
+      "symbol": "cUSDC",
+      "tags": [
+        "base"
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}

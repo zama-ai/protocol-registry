@@ -308,6 +308,7 @@ Apps & tokens on mainnet: the confidential tokens and their registry, confidenti
 | Contract | Address |
 | -------- | ------- |
 | Confidential Swap | [`0x8Fe22dC7e624c02b1805d41E09741490E1018C01`](https://eth.blockscout.com/address/0x8Fe22dC7e624c02b1805d41E09741490E1018C01) |
+| Confidential Swap compliance address | [`0x9b828219ad863491eb9b5225aE2d133eEDEa9B71`](https://eth.blockscout.com/address/0x9b828219ad863491eb9b5225aE2d133eEDEa9B71) |
 
 ## Polygon
 
