@@ -88,6 +88,7 @@
 | `CONFIDENTIAL_XAUT` | `confidential_wrapper` | [`0x73cc9aF9d6BEFdb3c3fAf8a5E8c05Cb95FdaEEf1`](https://eth.blockscout.com/address/0x73cc9aF9d6BEFdb3c3fAf8a5E8c05Cb95FdaEEf1) | cXAUt. |
 | `CONFIDENTIAL_YZPRVT` | `confidential_wrapper` | [`0x4Ee9f7127989cACE1929217190C098b7499e8d4E`](https://eth.blockscout.com/address/0x4Ee9f7127989cACE1929217190C098b7499e8d4E) | cyzPRVT. |
 | `CONFIDENTIAL_ZAMA` | `confidential_wrapper` | [`0x80CB147Fd86dC6dEe3Eee7e4Cee33d1397d98071`](https://eth.blockscout.com/address/0x80CB147Fd86dC6dEe3Eee7e4Cee33d1397d98071) | cZAMA. |
+| `HANDLE_ALLOWER` | `handle_allower` | [`0x523c3041afCF80cB13AA78302DB2d562C1B3eC3F`](https://eth.blockscout.com/address/0x523c3041afCF80cB13AA78302DB2d562C1B3eC3F) | HandleAllower. Turns an encrypted input into a handle other addresses can use, for multisig transfers. |
 
 ### Confidential DeFi
 
@@ -305,18 +306,6 @@
 | `HYPEREVM_OFT_SAFE` | `gnosis_safe` | [`0x0d66642a5Bc6E32e013f47E08f9db9bDb1268827`](https://hyperevmscan.io/address/0x0d66642a5Bc6E32e013f47E08f9db9bDb1268827) | Only owns ZAMA_OFT_HYPEREVM. |
 
 ## Polygon (`polygon`)
-
-### Wrappers registry
-
-| Contract | Type | Address | Notes |
-| -------- | ---- | ------- | ----- |
-| `POLYGON_TOKEN_WRAPPER_REGISTRY` | `token_wrapper_registry` | [`0xc8908569868758dAF814B5a8b96bBc44D1653d54`](https://polygon.blockscout.com/address/0xc8908569868758dAF814B5a8b96bBc44D1653d54) | — |
-
-### Confidential tokens
-
-| Contract | Type | Address | Notes |
-| -------- | ---- | ------- | ----- |
-| `POLYGON_CONFIDENTIAL_USDC` | `confidential_wrapper` | [`0xbC8d2F447d16A3a28B554C684659177245CEd8E3`](https://polygon.blockscout.com/address/0xbC8d2F447d16A3a28B554C684659177245CEd8E3) | cUSDC. The underlying token is the native USDC polygon token, not the bridged one |
 
 ### Governance
 

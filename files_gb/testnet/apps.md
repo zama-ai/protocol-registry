@@ -16,6 +16,12 @@ Apps & tokens on testnet: the confidential tokens and their registry, confidenti
 | ---- | ------ | ------- | ---------------- |
 | Confidential USDC (Mock) | `cUSDCMock` | [`0xbD875FBC6048461f703691793049Da082CeF9e78`](https://testnet.bscscan.com/address/0xbD875FBC6048461f703691793049Da082CeF9e78) | [`0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC`](https://testnet.bscscan.com/address/0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC) |
 
+#### Other contracts
+
+| Contract | Address |
+| -------- | ------- |
+| `BNB_HANDLE_ALLOWER` | [`0x623BaB595de4493e0d3C9E5b18a16dD6C74A95aF`](https://testnet.bscscan.com/address/0x623BaB595de4493e0d3C9E5b18a16dD6C74A95aF) |
+
 ## Ethereum Sepolia
 
 ### Token
@@ -70,6 +76,12 @@ Apps & tokens on testnet: the confidential tokens and their registry, confidenti
 | Confidential WETH (Mock) | `cWETHMock` | [`0x46208622DA27d91db4f0393733C8BA082ed83158`](https://eth-sepolia.blockscout.com/address/0x46208622DA27d91db4f0393733C8BA082ed83158) | [`0xff54739b16576FA5402F211D0b938469Ab9A5f3F`](https://eth-sepolia.blockscout.com/address/0xff54739b16576FA5402F211D0b938469Ab9A5f3F) |
 | Confidential XAUt (Mock) | `cXAUtMock` | [`0xe4FcF848739845BC81Dee1d5352cf3844F0a60C7`](https://eth-sepolia.blockscout.com/address/0xe4FcF848739845BC81Dee1d5352cf3844F0a60C7) | [`0x24377AE4AA0C45ecEe71225007f17c5D423dd940`](https://eth-sepolia.blockscout.com/address/0x24377AE4AA0C45ecEe71225007f17c5D423dd940) |
 | Confidential ZAMA (Mock) | `cZAMAMock` | [`0xf2D628d2598aF4eAF94CB76a437Ff86CA78FfbFB`](https://eth-sepolia.blockscout.com/address/0xf2D628d2598aF4eAF94CB76a437Ff86CA78FfbFB) | [`0x9216F67a276B4bf1D883C4Ec24095C2bc53C2ef4`](https://eth-sepolia.blockscout.com/address/0x9216F67a276B4bf1D883C4Ec24095C2bc53C2ef4) |
+
+#### Other contracts
+
+| Contract | Address |
+| -------- | ------- |
+| `HANDLE_ALLOWER` | [`0x9127eae5aB0EeeA14978240469070687A33D43e7`](https://eth-sepolia.blockscout.com/address/0x9127eae5aB0EeeA14978240469070687A33D43e7) |
 
 ### Confidential DeFi
 
@@ -260,12 +272,3 @@ Apps & tokens on testnet: the confidential tokens and their registry, confidenti
 | -------- | ------- |
 | Confidential Swap | [`0xab86445f72A64A99C8d248dcE004915B45C88e20`](https://eth-sepolia.blockscout.com/address/0xab86445f72A64A99C8d248dcE004915B45C88e20) |
 | Confidential Swap compliance address | [`0xca4AAcE42e1B0D846E2564C910A1DE78Cea7Ad26`](https://eth-sepolia.blockscout.com/address/0xca4AAcE42e1B0D846E2564C910A1DE78Cea7Ad26) |
-
-## Polygon Amoy
-
-### Token
-
-| Contract | Address |
-| -------- | ------- |
-| USD Coin (Mock) | [`0x8516e725223e3F829537D6A877E1aAE954811B69`](https://amoy.polygonscan.com/address/0x8516e725223e3F829537D6A877E1aAE954811B69) |
-| Tether USD (Mock) | [`0x164F5A056166d8F2ce09FdAc6d040209a8C94d01`](https://amoy.polygonscan.com/address/0x164F5A056166d8F2ce09FdAc6d040209a8C94d01) |

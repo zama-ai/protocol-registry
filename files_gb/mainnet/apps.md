@@ -48,6 +48,12 @@ Apps & tokens on mainnet: the confidential tokens and their registry, confidenti
 | Confidential yzPRVT | `cyzPRVT` | [`0x4Ee9f7127989cACE1929217190C098b7499e8d4E`](https://eth.blockscout.com/address/0x4Ee9f7127989cACE1929217190C098b7499e8d4E) | [`0xC15bBF1Ad6129859628d06115a64581006EC62aC`](https://eth.blockscout.com/address/0xC15bBF1Ad6129859628d06115a64581006EC62aC) |
 | Confidential ZAMA | `cZAMA` | [`0x80CB147Fd86dC6dEe3Eee7e4Cee33d1397d98071`](https://eth.blockscout.com/address/0x80CB147Fd86dC6dEe3Eee7e4Cee33d1397d98071) | [`0xA12CC123ba206d4031D1c7f6223D1C2Ec249f4f3`](https://eth.blockscout.com/address/0xA12CC123ba206d4031D1c7f6223D1C2Ec249f4f3) |
 
+#### Other contracts
+
+| Contract | Address |
+| -------- | ------- |
+| `HANDLE_ALLOWER` | [`0x523c3041afCF80cB13AA78302DB2d562C1B3eC3F`](https://eth.blockscout.com/address/0x523c3041afCF80cB13AA78302DB2d562C1B3eC3F) |
+
 ### Confidential DeFi
 
 #### Bitwise Premium RWA AUSD
@@ -309,17 +315,3 @@ Apps & tokens on mainnet: the confidential tokens and their registry, confidenti
 | -------- | ------- |
 | Confidential Swap | [`0x8Fe22dC7e624c02b1805d41E09741490E1018C01`](https://eth.blockscout.com/address/0x8Fe22dC7e624c02b1805d41E09741490E1018C01) |
 | Confidential Swap compliance address | [`0x9b828219ad863491eb9b5225aE2d133eEDEa9B71`](https://eth.blockscout.com/address/0x9b828219ad863491eb9b5225aE2d133eEDEa9B71) |
-
-## Polygon
-
-### Wrappers registry
-
-| Contract | Address |
-| -------- | ------- |
-| Wrappers Registry | [`0xc8908569868758dAF814B5a8b96bBc44D1653d54`](https://polygon.blockscout.com/address/0xc8908569868758dAF814B5a8b96bBc44D1653d54) |
-
-### Confidential tokens
-
-| Name | Symbol | Address | Underlying token |
-| ---- | ------ | ------- | ---------------- |
-| Confidential USDC | `cUSDC` | [`0xbC8d2F447d16A3a28B554C684659177245CEd8E3`](https://polygon.blockscout.com/address/0xbC8d2F447d16A3a28B554C684659177245CEd8E3) | [`0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359`](https://polygon.blockscout.com/address/0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359) |

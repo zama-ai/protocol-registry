@@ -15,6 +15,7 @@
 | Contract | Type | Address | Notes |
 | -------- | ---- | ------- | ----- |
 | `BNB_CONFIDENTIAL_USDC_MOCK` | `confidential_wrapper` | [`0xbD875FBC6048461f703691793049Da082CeF9e78`](https://testnet.bscscan.com/address/0xbD875FBC6048461f703691793049Da082CeF9e78) | cUSDCMock. |
+| `BNB_HANDLE_ALLOWER` | `handle_allower` | [`0x623BaB595de4493e0d3C9E5b18a16dD6C74A95aF`](https://testnet.bscscan.com/address/0x623BaB595de4493e0d3C9E5b18a16dD6C74A95aF) | HandleAllower. Turns an encrypted input into a handle other addresses can use, for multisig transfers. |
 
 ### Governance
 
@@ -124,6 +125,7 @@
 | `CONFIDENTIAL_WETH_MOCK` | `confidential_wrapper` | [`0x46208622DA27d91db4f0393733C8BA082ed83158`](https://eth-sepolia.blockscout.com/address/0x46208622DA27d91db4f0393733C8BA082ed83158) | cWETHMock. |
 | `CONFIDENTIAL_XAUT_MOCK` | `confidential_wrapper` | [`0xe4FcF848739845BC81Dee1d5352cf3844F0a60C7`](https://eth-sepolia.blockscout.com/address/0xe4FcF848739845BC81Dee1d5352cf3844F0a60C7) | cXAUtMock. |
 | `CONFIDENTIAL_ZAMA_MOCK` | `confidential_wrapper` | [`0xf2D628d2598aF4eAF94CB76a437Ff86CA78FfbFB`](https://eth-sepolia.blockscout.com/address/0xf2D628d2598aF4eAF94CB76a437Ff86CA78FfbFB) | cZAMAMock. |
+| `HANDLE_ALLOWER` | `handle_allower` | [`0x9127eae5aB0EeeA14978240469070687A33D43e7`](https://eth-sepolia.blockscout.com/address/0x9127eae5aB0EeeA14978240469070687A33D43e7) | HandleAllower. Turns an encrypted input into a handle other addresses can use, for multisig transfers. |
 
 ### Confidential DeFi
 
@@ -303,13 +305,6 @@
 | `PROTOCOL_PAYMENT` | `gateway_protocol_payment` | [`0xAA1d9D4927A62f842F0DE5AD6b8dFDB074Fa62f2`](https://explorer.testnet.zama.org/address/0xAA1d9D4927A62f842F0DE5AD6b8dFDB074Fa62f2) | — |
 
 ## Polygon Amoy (`polygon_amoy`)
-
-### Token
-
-| Contract | Type | Address | Notes |
-| -------- | ---- | ------- | ----- |
-| `AMOY_USDC_MOCK` | `erc20` | [`0x8516e725223e3F829537D6A877E1aAE954811B69`](https://amoy.polygonscan.com/address/0x8516e725223e3F829537D6A877E1aAE954811B69) | USDCMock. Mock USDC on Polygon Amoy. Minting restricted to 1M tokens. |
-| `AMOY_USDT_MOCK` | `erc20` | [`0x164F5A056166d8F2ce09FdAc6d040209a8C94d01`](https://amoy.polygonscan.com/address/0x164F5A056166d8F2ce09FdAc6d040209a8C94d01) | USDTMock. Mock USDT on Polygon Amoy. Minting restricted to 1M tokens |
 
 ### Governance
 
