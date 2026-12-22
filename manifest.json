@@ -1,6 +1,6 @@
 {
-  "git_source_commit": "7268628ca1aff722dc23335b88ee119538201dde",
-  "generated_at": "2026-12-22T13:25:14.587Z",
+  "git_source_commit": "fd1b25560548543365a44ddc937743ba7bf1545e",
+  "generated_at": "2026-12-22T19:38:20.944Z",
   "files_sha256sum": {
     "files_gb/.gitbook.yaml": "0f5addf71643ef2ff35baa101f32fd26e259ee9e643dc626906780f3ec90199c",
     "files_gb/mainnet/apps.md": "5d3c3273df8dc055acaa528826b36c43143551e0ba24ec8bb9cb5440ed61dcd0",
@@ -9,10 +9,10 @@
     "files_gb/SUMMARY.md": "a467e9ea7a2ef50b7e60e761a6211e139af32039cc35dd7082dda3c643a8f02f",
     "files_gb/testnet/apps.md": "d3314488f7a8d561a158e48b27d136a2657091647e3daece46a5c69d246e4d69",
     "files_gb/testnet/core.md": "aeae3dfef337f81fdd3a87dbfc3ee0e6cb0e8f21466a5675ec7f725358af1d0d",
-    "mainnet.json": "958a2b7ce116faac41e143c2b93124d0a34bf045fcb23a5c9706bf4edc5269d2",
-    "mainnet.md": "364e47f7a7409b9757cbf1b3638aee61a9372aac6e841efd0ca7cad97798a60f",
-    "testnet.json": "4ba074e7c15fcc838f5678058be79810c4d62d5ed9ccc97b3d68c1f33934d8cf",
-    "testnet.md": "e145f21c4849d2d99a12eecdf533d10e6477bae40e7701b1ba0157afc26d1de9",
+    "mainnet.json": "8a2c3ad3009bd7da605b3b7497085bd31870578be608fb5227ff42b241e050d3",
+    "mainnet.md": "fdd758ffa10f9bad0e95eb42892f16f57e7ae656d43397f265928a18c902ef8b",
+    "testnet.json": "7d076d951efbdf44aa81179ab27e194071e007d2239d0da85839230f072480f7",
+    "testnet.md": "353e6f2c8ac0803ad0feded9f647f7e32315112bcaecd6663978796f8a7c8d14",
     "tokenlist/bsc_testnet.tokenlist.json": "e9ddfa76f3e09376e7501ef28e12a2f1a3b53b528e128d962a607bbf31d97cc8",
     "tokenlist/ethereum_sepolia.tokenlist.json": "277937cf28b14cec79b1045a8996e3f67b7fa7330a8a5bd006110590a051b3fb",
     "tokenlist/ethereum.tokenlist.json": "98af680b7a6996748ad14d832f4e339e406ba15804d699bcd33826c3407abb21"

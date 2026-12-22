@@ -94,6 +94,7 @@
       "vault_address": "0xB344e331A3cDa61D329fb3Cca2Be5942da87c418"
     },
     "BITWISE_AUSD_PREMIUM_RWA_VAULT": {
+      "adapter": "erc4626",
       "address": "0xB344e331A3cDa61D329fb3Cca2Be5942da87c418",
       "chain": "ethereum",
       "deployment_block": 25825349,
@@ -103,7 +104,7 @@
       "owner": "0x510F3b6621D9eA392d4F7632d02aBCf8ba92Bd6F",
       "source_verified": true,
       "symbol": "PAPY",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0x00000000eFE302BEAA2b3e6e1b18d08D69a9012a"
     },
     "BNB_OFT_SAFE": {
@@ -658,6 +659,7 @@
       "vault_address": "0x3d5EcCb62974178236A768A7ef14D3ce468Fbe91"
     },
     "CONFIDENTIAL_WINTERMUTE_WBTC_VAULT": {
+      "adapter": "erc4626",
       "address": "0x3d5EcCb62974178236A768A7ef14D3ce468Fbe91",
       "chain": "ethereum",
       "deployment_block": 25935135,
@@ -667,7 +669,7 @@
       "owner": "0xB83A77677c51aAf6c45b0b64199eAe6938559E5e",
       "source_verified": true,
       "symbol": "armcWBTC",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599"
     },
     "CONFIDENTIAL_WINTERMUTE_WBTC_WHITELIST_SEND_ASSETS_GATE": {
@@ -769,6 +771,7 @@
       "vault_address": "0x32401B9fb79065Bc15949DE0BD43927492f02F0C"
     },
     "FLOWDESK_AUSD_RWA_VAULT": {
+      "adapter": "erc4626",
       "address": "0x32401B9fb79065Bc15949DE0BD43927492f02F0C",
       "chain": "ethereum",
       "deployment_block": 24671403,
@@ -778,7 +781,7 @@
       "owner": "0x3BDA489E8f82f771E3acF4510b36a4df8FD457eA",
       "source_verified": true,
       "symbol": "fAUSDe",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0x00000000eFE302BEAA2b3e6e1b18d08D69a9012a"
     },
     "FLOWDESK_USDT_HIGH_YIELD_DEPOSIT_VAULT_BATCHER": {
@@ -810,6 +813,7 @@
       "vault_address": "0xb48C056C5608bA2Ee4cD94AF2bF4b1F25295Bd7e"
     },
     "FLOWDESK_USDT_HIGH_YIELD_VAULT": {
+      "adapter": "erc4626",
       "address": "0xb48C056C5608bA2Ee4cD94AF2bF4b1F25295Bd7e",
       "chain": "ethereum",
       "deployment_block": 25946991,
@@ -819,7 +823,7 @@
       "owner": "0x96a943e7Faf7C5ac1Ab2Bc61cF5Ebc7BE9DbA660",
       "source_verified": true,
       "symbol": "fcUSDT",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
     },
     "FLOWDESK_USDT_HIGH_YIELD_WHITELIST_SEND_ASSETS_GATE": {
@@ -1053,6 +1057,7 @@
       "vault_address": "0x5415a15Fa701B857E51F609B4449f7E0e9e708dB"
     },
     "NUVA_HOME_VAULT": {
+      "adapter": "nuva-home",
       "address": "0x5415a15Fa701B857E51F609B4449f7E0e9e708dB",
       "chain": "ethereum",
       "deployment_block": 25997515,
@@ -1060,7 +1065,7 @@
       "name": "Nuva Home",
       "note": "Vault of the nuva-home confidential vault: the vault batchers deposit into it and redeem from it.",
       "owner": "0xDEa75A312b2F99b5A7558c4636897b39C195E241",
-      "type": "nuva_home_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "OPERATOR_REWARDER_ARTIFACT_COPROCESSOR": {
@@ -1418,6 +1423,7 @@
       "vault_address": "0xD258029cF5a177e3306E09Fbea63424543a505c0"
     },
     "PLUME_OPAL_VAULT": {
+      "adapter": "nest",
       "address": "0xD258029cF5a177e3306E09Fbea63424543a505c0",
       "chain": "ethereum",
       "deployment_block": 24970624,
@@ -1426,7 +1432,7 @@
       "note": "Vault of the plume-opal confidential vault: the vault batchers deposit into it and redeem from it.",
       "owner": "0x34e8BB9E0fa50d63BfCa1D8E83ddba0D9fD5C062",
       "symbol": "nOPAL",
-      "type": "nest_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "POLYGON_ACL_HOST": {
@@ -1576,6 +1582,7 @@
       "vault_address": "0x181E5738D593CE29CcDC91bC562D45da3c480796"
     },
     "RE7_ONDO_USDC_VAULT": {
+      "adapter": "erc4626",
       "address": "0x181E5738D593CE29CcDC91bC562D45da3c480796",
       "chain": "ethereum",
       "deployment_block": 26399187,
@@ -1584,7 +1591,7 @@
       "note": "Vault of the re7-ondo-usdc confidential vault: the vault batchers deposit into it and redeem from it.",
       "owner": "0xa58f41ddFD3E8e601349DbF5ac0213F614150f0f",
       "symbol": "re7coUSDC",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "RE7_ONDO_USDC_WHITELIST_SEND_ASSETS_GATE": {
@@ -1634,6 +1641,7 @@
       "vault_address": "0xE0181090c22579B6A217f1522cbf8c9f1F0C1965"
     },
     "ROCKAWAYX_USDC_HIGH_YIELD_VAULT": {
+      "adapter": "erc4626",
       "address": "0xE0181090c22579B6A217f1522cbf8c9f1F0C1965",
       "chain": "ethereum",
       "deployment_block": 24722518,
@@ -1643,7 +1651,7 @@
       "owner": "0xbBacDCFB9691DFA1066aB29edfcc4A73f6DEf918",
       "source_verified": true,
       "symbol": "roxUSDCy",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "ROCKAWAYX_USDC_RWA_DEPOSIT_VAULT_BATCHER": {
@@ -1675,6 +1683,7 @@
       "vault_address": "0xc207d3f66537D7F66456808379A0E560cF20Da36"
     },
     "ROCKAWAYX_USDC_RWA_VAULT": {
+      "adapter": "erc4626",
       "address": "0xc207d3f66537D7F66456808379A0E560cF20Da36",
       "chain": "ethereum",
       "deployment_block": 25938780,
@@ -1684,7 +1693,7 @@
       "owner": "0xbBacDCFB9691DFA1066aB29edfcc4A73f6DEf918",
       "source_verified": true,
       "symbol": "roxcUSDC",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "ROCKAWAYX_USDC_RWA_WHITELIST_SEND_ASSETS_GATE": {
@@ -1725,6 +1734,7 @@
       "vault_address": "0x7F876BF31089A8D13ccF8F1158Ef7bFecA2dDF94"
     },
     "SATURN_USDC_VAULT": {
+      "adapter": "erc4626",
       "address": "0x7F876BF31089A8D13ccF8F1158Ef7bFecA2dDF94",
       "chain": "ethereum",
       "deployment_block": 26397653,
@@ -1733,7 +1743,7 @@
       "note": "Vault of the saturn-usdc confidential vault: the vault batchers deposit into it and redeem from it.",
       "owner": "0xEe7E9bb21D5589BF657b94083dB2fA349a3918C8",
       "symbol": "satcUSDC",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "SATURN_USDC_WHITELIST_SEND_ASSETS_GATE": {
@@ -1794,6 +1804,7 @@
       "vault_address": "0xbEEF00A59B577423653A1526c7009bdE103F542B"
     },
     "STEAKHOUSE_CONFIDENTIAL_PRIME_USDC_VAULT": {
+      "adapter": "erc4626",
       "address": "0xbEEF00A59B577423653A1526c7009bdE103F542B",
       "chain": "ethereum",
       "deployment_block": 25351236,
@@ -1803,7 +1814,7 @@
       "owner": "0x4D7bd498Bb24098Ca281C05519629c605407f71d",
       "source_verified": true,
       "symbol": "steakcUSDC",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "STEAKHOUSE_CONFIDENTIAL_PRIME_USDC_WHITELIST_SEND_ASSETS_GATE": {
@@ -1846,6 +1857,7 @@
       "vault_address": "0xbeeffABcd0dB09589Dd21854aa760C52aB4bf04F"
     },
     "STEAKHOUSE_TGBP_VAULT": {
+      "adapter": "erc4626",
       "address": "0xbeeffABcd0dB09589Dd21854aa760C52aB4bf04F",
       "chain": "ethereum",
       "deployment_block": 24900696,
@@ -1855,7 +1867,7 @@
       "owner": "0x4D7bd498Bb24098Ca281C05519629c605407f71d",
       "source_verified": true,
       "symbol": "bbqTGBP",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0x27f6c8289550fCE67f6B50BeD1F519966aFE5287"
     },
     "STEAKHOUSE_USDC_HIGH_YIELD_DEPOSIT_VAULT_BATCHER": {
@@ -1887,6 +1899,7 @@
       "vault_address": "0xbeeff2C5bF38f90e3482a8b19F12E5a6D2FCa757"
     },
     "STEAKHOUSE_USDC_HIGH_YIELD_VAULT": {
+      "adapter": "erc4626",
       "address": "0xbeeff2C5bF38f90e3482a8b19F12E5a6D2FCa757",
       "chain": "ethereum",
       "deployment_block": 23671563,
@@ -1896,7 +1909,7 @@
       "owner": "0x4D7bd498Bb24098Ca281C05519629c605407f71d",
       "source_verified": true,
       "symbol": "bbqUSDC",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "STEAKHOUSE_USDT_HIGH_YIELD_DEPOSIT_VAULT_BATCHER": {
@@ -1928,6 +1941,7 @@
       "vault_address": "0xbeeff07d991C04CD640DE9F15C08ba59c4FEDEb7"
     },
     "STEAKHOUSE_USDT_HIGH_YIELD_VAULT": {
+      "adapter": "erc4626",
       "address": "0xbeeff07d991C04CD640DE9F15C08ba59c4FEDEb7",
       "chain": "ethereum",
       "deployment_block": 24002068,
@@ -1937,7 +1951,7 @@
       "owner": "0x4D7bd498Bb24098Ca281C05519629c605407f71d",
       "source_verified": true,
       "symbol": "bbqUSDT",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
     },
     "STEAKHOUSE_USDT_PRIME_DEPOSIT_VAULT_BATCHER": {
@@ -1969,6 +1983,7 @@
       "vault_address": "0xbeef003C68896c7D2c3c60d363e8d71a49Ab2bf9"
     },
     "STEAKHOUSE_USDT_PRIME_VAULT": {
+      "adapter": "erc4626",
       "address": "0xbeef003C68896c7D2c3c60d363e8d71a49Ab2bf9",
       "chain": "ethereum",
       "deployment_block": 23903259,
@@ -1978,7 +1993,7 @@
       "owner": "0x4D7bd498Bb24098Ca281C05519629c605407f71d",
       "source_verified": true,
       "symbol": "steakUSDT",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
     },
     "TOKEN_WRAPPER_REGISTRY": {
@@ -2028,6 +2043,7 @@
       "vault_address": "0x55C1B6e461a6334B567bAF0FEb5D728715446f05"
     },
     "WINTERMUTE_USDC_PENDLE_LOOPING_VAULT": {
+      "adapter": "erc4626",
       "address": "0x55C1B6e461a6334B567bAF0FEb5D728715446f05",
       "chain": "ethereum",
       "deployment_block": 25682655,
@@ -2037,7 +2053,7 @@
       "owner": "0xB83A77677c51aAf6c45b0b64199eAe6938559E5e",
       "source_verified": true,
       "symbol": "pendleUSDC",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "WINTERMUTE_USDC_PRIME_DEPOSIT_VAULT_BATCHER": {
@@ -2069,6 +2085,7 @@
       "vault_address": "0x5dc53a23AdC9f2Bed98de6F59F7F309a7c71FF2B"
     },
     "WINTERMUTE_USDC_PRIME_VAULT": {
+      "adapter": "erc4626",
       "address": "0x5dc53a23AdC9f2Bed98de6F59F7F309a7c71FF2B",
       "chain": "ethereum",
       "deployment_block": 24936277,
@@ -2078,7 +2095,7 @@
       "owner": "0xB83A77677c51aAf6c45b0b64199eAe6938559E5e",
       "source_verified": true,
       "symbol": "armUSDCp",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "WINTERMUTE_USDC_SELECT_DEPOSIT_VAULT_BATCHER": {
@@ -2110,6 +2127,7 @@
       "vault_address": "0xA2EAaD0D586cF9FD73bb2c09cF6A7E3e187D68cd"
     },
     "WINTERMUTE_USDC_SELECT_VAULT": {
+      "adapter": "erc4626",
       "address": "0xA2EAaD0D586cF9FD73bb2c09cF6A7E3e187D68cd",
       "chain": "ethereum",
       "deployment_block": 24936985,
@@ -2119,7 +2137,7 @@
       "owner": "0xB83A77677c51aAf6c45b0b64199eAe6938559E5e",
       "source_verified": true,
       "symbol": "armUSDCs",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "WINTERMUTE_USDT_PRIME_DEPOSIT_VAULT_BATCHER": {
@@ -2151,6 +2169,7 @@
       "vault_address": "0xBf29043164660C60A2a72Cd15FFe2304e87B6838"
     },
     "WINTERMUTE_USDT_PRIME_VAULT": {
+      "adapter": "erc4626",
       "address": "0xBf29043164660C60A2a72Cd15FFe2304e87B6838",
       "chain": "ethereum",
       "deployment_block": 25244580,
@@ -2160,7 +2179,7 @@
       "owner": "0xB83A77677c51aAf6c45b0b64199eAe6938559E5e",
       "source_verified": true,
       "symbol": "armUSDTp",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
     },
     "WINTERMUTE_USDT_SELECT_DEPOSIT_VAULT_BATCHER": {
@@ -2192,6 +2211,7 @@
       "vault_address": "0x500aE64100D7DbDb640531085C2F5d40cDC8930D"
     },
     "WINTERMUTE_USDT_SELECT_VAULT": {
+      "adapter": "erc4626",
       "address": "0x500aE64100D7DbDb640531085C2F5d40cDC8930D",
       "chain": "ethereum",
       "deployment_block": 25827302,
@@ -2201,7 +2221,7 @@
       "owner": "0xB83A77677c51aAf6c45b0b64199eAe6938559E5e",
       "source_verified": true,
       "symbol": "armUSDTs",
-      "type": "erc4626_vault",
+      "type": "vault",
       "underlying_token": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
     },
     "YUZU_YZPRVT_DEPOSIT_VAULT_BATCHER": {
@@ -2270,6 +2290,7 @@
       "vault_address": "0xC15bBF1Ad6129859628d06115a64581006EC62aC"
     },
     "YUZU_YZPRVT_VAULT": {
+      "adapter": "yuzu",
       "address": "0xC15bBF1Ad6129859628d06115a64581006EC62aC",
       "chain": "ethereum",
       "deployment_block": 26390712,
@@ -2278,7 +2299,7 @@
       "note": "Vault of the yuzu-yzprvt confidential vault: the vault batchers deposit into it and redeem from it.",
       "owner": "0xD2160Ad387C592010650B3BFE14a5e1A17DC7E5e",
       "symbol": "yzPRVT",
-      "type": "yuzu_vault",
+      "type": "vault",
       "underlying_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
     },
     "ZAMA_OFT_ADAPTER": {
