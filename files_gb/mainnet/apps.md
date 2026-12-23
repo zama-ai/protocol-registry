@@ -108,13 +108,20 @@ Machine-readable list of these tokens: [token list](https://registry.zama.org/to
 
 | Contract | Address |
 | -------- | ------- |
-| Deposit batcher | [`0x5e17f16E4809Cff7b9EF5F675E5310f9231d8EEb`](https://eth.blockscout.com/address/0x5e17f16E4809Cff7b9EF5F675E5310f9231d8EEb) |
+| Deposit batcher 1 | [`0x5e17f16E4809Cff7b9EF5F675E5310f9231d8EEb`](https://eth.blockscout.com/address/0x5e17f16E4809Cff7b9EF5F675E5310f9231d8EEb) |
+| Deposit batcher 2 | [`0x306e37D42606A729d2DeF5A2b1b9405F590AFb83`](https://eth.blockscout.com/address/0x306e37D42606A729d2DeF5A2b1b9405F590AFb83) |
 | Redeem batcher 1 | [`0xF9Dbd6E545e727B1116c6846B1c720356b851fe6`](https://eth.blockscout.com/address/0xF9Dbd6E545e727B1116c6846B1c720356b851fe6) |
 | Redeem batcher 2 | [`0x64a9dC239E9CE46dCA1da491279a6a0C29339460`](https://eth.blockscout.com/address/0x64a9dC239E9CE46dCA1da491279a6a0C29339460) |
 | Redeem batcher 3 | [`0xAD75E4e9BCCFCDc93927D293E927B6D50c260EE2`](https://eth.blockscout.com/address/0xAD75E4e9BCCFCDc93927D293E927B6D50c260EE2) |
 | Redeem batcher 4 | [`0x8dFE239a7a4e0A5315786c3dF92CB0a1aB1D0858`](https://eth.blockscout.com/address/0x8dFE239a7a4e0A5315786c3dF92CB0a1aB1D0858) |
 | Redeem batcher 5 | [`0xD551180EA53DA0bE7647B5b57fF011E16534c071`](https://eth.blockscout.com/address/0xD551180EA53DA0bE7647B5b57fF011E16534c071) |
 | Redeem batcher 6 | [`0xd274f32c9133B794ffE1849f1a9B8d0Ad58Ea04f`](https://eth.blockscout.com/address/0xd274f32c9133B794ffE1849f1a9B8d0Ad58Ea04f) |
+| Redeem batcher 7 | [`0xb8A8a201ca98e2018c506bFeA1A6d7a33845367A`](https://eth.blockscout.com/address/0xb8A8a201ca98e2018c506bFeA1A6d7a33845367A) |
+| Redeem batcher 8 | [`0x0331Bf0172D6cEe24f409F3889382cF43F745b11`](https://eth.blockscout.com/address/0x0331Bf0172D6cEe24f409F3889382cF43F745b11) |
+| Redeem batcher 9 | [`0x8899AE828C348624D17216fF670EE4C55FA0D370`](https://eth.blockscout.com/address/0x8899AE828C348624D17216fF670EE4C55FA0D370) |
+| Redeem batcher 10 | [`0xC7da56E48A560288fD90b7f33BC325a638993AAF`](https://eth.blockscout.com/address/0xC7da56E48A560288fD90b7f33BC325a638993AAF) |
+| Redeem batcher 11 | [`0x9027160fdA012aE212e7e103DBDD4b2d8b96aB3C`](https://eth.blockscout.com/address/0x9027160fdA012aE212e7e103DBDD4b2d8b96aB3C) |
+| Redeem batcher 12 | [`0x7BaC1269e47b54Fc2ED95eCD25861479E998A80f`](https://eth.blockscout.com/address/0x7BaC1269e47b54Fc2ED95eCD25861479E998A80f) |
 | cShare (wraps the vault share) | [`0xFcAbd11434e98cEDB57e4B3416189f600A509E2E`](https://eth.blockscout.com/address/0xFcAbd11434e98cEDB57e4B3416189f600A509E2E) |
 | cAsset (wraps the underlying) | [`0xe978F22157048E5DB8E5d07971376e86671672B2`](https://eth.blockscout.com/address/0xe978F22157048E5DB8E5d07971376e86671672B2) |
 | Vault | [`0x5415a15Fa701B857E51F609B4449f7E0e9e708dB`](https://eth.blockscout.com/address/0x5415a15Fa701B857E51F609B4449f7E0e9e708dB) |
@@ -294,11 +301,16 @@ Machine-readable list of these tokens: [token list](https://registry.zama.org/to
 
 | Contract | Address |
 | -------- | ------- |
-| Deposit batcher | [`0x480218D6DcAf949EBe2C1c00298F1F4fF825Dd17`](https://eth.blockscout.com/address/0x480218D6DcAf949EBe2C1c00298F1F4fF825Dd17) |
+| Deposit batcher 1 | [`0x480218D6DcAf949EBe2C1c00298F1F4fF825Dd17`](https://eth.blockscout.com/address/0x480218D6DcAf949EBe2C1c00298F1F4fF825Dd17) |
+| Deposit batcher 2 | [`0x3060252214A1D0aBf5000B0D9182E7D684336bC0`](https://eth.blockscout.com/address/0x3060252214A1D0aBf5000B0D9182E7D684336bC0) |
 | Redeem batcher 1 | [`0x245B57e81222c3B49f7c7c2546275b31aEB34228`](https://eth.blockscout.com/address/0x245B57e81222c3B49f7c7c2546275b31aEB34228) |
 | Redeem batcher 2 | [`0x508874D8fA085f46434CEF344c85030893c923E3`](https://eth.blockscout.com/address/0x508874D8fA085f46434CEF344c85030893c923E3) |
 | Redeem batcher 3 | [`0xe7326eC1aDBf1DcbBc89eAACEcEc1B5276C16594`](https://eth.blockscout.com/address/0xe7326eC1aDBf1DcbBc89eAACEcEc1B5276C16594) |
 | Redeem batcher 4 | [`0x174d8cc703E7EA265EE1eba7b38a0b6419F5d61f`](https://eth.blockscout.com/address/0x174d8cc703E7EA265EE1eba7b38a0b6419F5d61f) |
+| Redeem batcher 5 | [`0x27037D08fCb9D36cFd290721dC111eDDEfe6Fc97`](https://eth.blockscout.com/address/0x27037D08fCb9D36cFd290721dC111eDDEfe6Fc97) |
+| Redeem batcher 6 | [`0x5302B322c4Be5d96695B9900E90A3cA1B0eAbA4A`](https://eth.blockscout.com/address/0x5302B322c4Be5d96695B9900E90A3cA1B0eAbA4A) |
+| Redeem batcher 7 | [`0x628e778a19845Dc805d32Efd4bf05D59ca4027db`](https://eth.blockscout.com/address/0x628e778a19845Dc805d32Efd4bf05D59ca4027db) |
+| Redeem batcher 8 | [`0x116d3B61dac5dd7CB09162D6F7a6849e1eFE6Bb2`](https://eth.blockscout.com/address/0x116d3B61dac5dd7CB09162D6F7a6849e1eFE6Bb2) |
 | cShare (wraps the vault share) | [`0x4Ee9f7127989cACE1929217190C098b7499e8d4E`](https://eth.blockscout.com/address/0x4Ee9f7127989cACE1929217190C098b7499e8d4E) |
 | cAsset (wraps the underlying) | [`0xe978F22157048E5DB8E5d07971376e86671672B2`](https://eth.blockscout.com/address/0xe978F22157048E5DB8E5d07971376e86671672B2) |
 | Vault | [`0xC15bBF1Ad6129859628d06115a64581006EC62aC`](https://eth.blockscout.com/address/0xC15bBF1Ad6129859628d06115a64581006EC62aC) |

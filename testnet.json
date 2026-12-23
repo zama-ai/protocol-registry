@@ -321,6 +321,20 @@
       "underlying_token": "GAUNTLET_USDC_FRONTIER_VAULT",
       "underlying_token_address": "0xAbca19eaBB28E7Af4D4497916e3212E705Bbed59"
     },
+    "CONFIDENTIAL_HUSDC1": {
+      "address": "0x5fa507D09F9653B16081f325E6bEF1cCB4F16c62",
+      "chain": "ethereum_sepolia",
+      "decimals": 6,
+      "deployment_block": 12390200,
+      "domain": "product",
+      "name": "Confidential hUSDC1",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
+      "symbol": "chUSDC1",
+      "type": "confidential_wrapper",
+      "underlying_token": "TURTLE_HARE_USDC_VAULT",
+      "underlying_token_address": "0x9BBb4bB85d84758748D5Be46A216d4912196E83F"
+    },
     "CONFIDENTIAL_LINK": {
       "address": "0x5d25a8B488354523A9105f541F428c1524b5eB64",
       "chain": "ethereum_sepolia",
@@ -643,6 +657,19 @@
       "symbol": "cUSDCMock",
       "type": "confidential_wrapper",
       "underlying_token": "0x9b5Cd13b8eFbB58Dc25A05CF411D8056058aDFfF"
+    },
+    "CONFIDENTIAL_USDCTURTLE": {
+      "address": "0xd11A113738dffDf90ed431a331484301399D1a71",
+      "chain": "ethereum_sepolia",
+      "decimals": 6,
+      "deployment_block": 12390199,
+      "domain": "product",
+      "name": "Confidential USDC (Turtle)",
+      "owner": "PROTOCOL_DAO",
+      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
+      "symbol": "cUSDCTurtle",
+      "type": "confidential_wrapper",
+      "underlying_token": "0x6Fb51Ce10221812Ce96bAc39cBD8C5B72a7EEeC9"
     },
     "CONFIDENTIAL_USDT_MOCK": {
       "address": "0x4E7B06D78965594eB5EF5414c357ca21E1554491",
@@ -1837,6 +1864,18 @@
       "owner": "PROTOCOL_DAO",
       "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
       "type": "token_wrapper_registry"
+    },
+    "TURTLE_HARE_USDC_VAULT": {
+      "adapter": "turtle",
+      "address": "0x9BBb4bB85d84758748D5Be46A216d4912196E83F",
+      "chain": "ethereum_sepolia",
+      "domain": "product",
+      "name": "Hare 1",
+      "note": "Vault of the turtle-hare-usdc confidential vault: the vault batchers deposit into it and redeem from it.",
+      "owner": "0x86965ac0B020a1766758DfEe05Cab80ff4Ce12a6",
+      "symbol": "hUSDC1",
+      "type": "vault",
+      "underlying_token": "0x6Fb51Ce10221812Ce96bAc39cBD8C5B72a7EEeC9"
     },
     "USDC_MOCK": {
       "address": "0x9b5Cd13b8eFbB58Dc25A05CF411D8056058aDFfF",

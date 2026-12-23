@@ -15,7 +15,7 @@
       "name": "Vault share"
     }
   },
-  "timestamp": "2026-12-14T22:10:51Z",
+  "timestamp": "2026-12-23T14:13:01Z",
   "tokens": [
     {
       "address": "0xaa5612FA27c927a0c7961f5AEFEE5ba3A0F9C891",
@@ -39,6 +39,19 @@
       },
       "name": "Confidential gtusdcf",
       "symbol": "cgtusdcf",
+      "tags": [
+        "vaultshare"
+      ]
+    },
+    {
+      "address": "0x5fa507D09F9653B16081f325E6bEF1cCB4F16c62",
+      "chainId": 11155111,
+      "decimals": 6,
+      "extensions": {
+        "underlying": "0x9BBb4bB85d84758748D5Be46A216d4912196E83F"
+      },
+      "name": "Confidential hUSDC1",
+      "symbol": "chUSDC1",
       "tags": [
         "vaultshare"
       ]
@@ -356,6 +369,19 @@
       ]
     },
     {
+      "address": "0xd11A113738dffDf90ed431a331484301399D1a71",
+      "chainId": 11155111,
+      "decimals": 6,
+      "extensions": {
+        "underlying": "0x6Fb51Ce10221812Ce96bAc39cBD8C5B72a7EEeC9"
+      },
+      "name": "Confidential USDC (Turtle)",
+      "symbol": "cUSDCTurtle",
+      "tags": [
+        "base"
+      ]
+    },
+    {
       "address": "0x4E7B06D78965594eB5EF5414c357ca21E1554491",
       "chainId": 11155111,
       "decimals": 6,
@@ -410,7 +436,7 @@
   ],
   "version": {
     "major": 1,
-    "minor": 0,
+    "minor": 1,
     "patch": 0
   }
 }

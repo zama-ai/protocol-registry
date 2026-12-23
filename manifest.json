@@ -1,20 +1,20 @@
 {
-  "git_source_commit": "a88b3c586be6784c3bc4c301250c121a0954b57f",
-  "generated_at": "2026-12-23T13:01:56.303Z",
+  "git_source_commit": "31bcba797cdf28c424d39972a9b3dcba41b6d5d7",
+  "generated_at": "2026-12-23T19:49:00.236Z",
   "files_sha256sum": {
     "files_gb/.gitbook.yaml": "0f5addf71643ef2ff35baa101f32fd26e259ee9e643dc626906780f3ec90199c",
-    "files_gb/mainnet/apps.md": "fda3e3d73782d174cf5bb98ce16725e81c39929d8183419c0f72fa941ffd64ef",
+    "files_gb/mainnet/apps.md": "b35a77219eba0f8b9898d0d748e7865b39e4471f4d5d3c8214f8dec153b6bd6b",
     "files_gb/mainnet/core.md": "fe414bec27c68255188d9f98da3de6e0bcc582235559e90fff9df4c94336b837",
     "files_gb/README.md": "01a01461966c53c399303a2889cbc380f6c83f48f317eb2b0e25d26025f52e4a",
     "files_gb/SUMMARY.md": "a467e9ea7a2ef50b7e60e761a6211e139af32039cc35dd7082dda3c643a8f02f",
-    "files_gb/testnet/apps.md": "aeee8e58410ce7c167111005ebfee7e0d5a8437178504bf46636dcbfa31c3654",
+    "files_gb/testnet/apps.md": "a44ff046d6f49ea3eeb8625c1c0442e1da21d90b157932ff47765a38750adb8d",
     "files_gb/testnet/core.md": "aeae3dfef337f81fdd3a87dbfc3ee0e6cb0e8f21466a5675ec7f725358af1d0d",
-    "mainnet.json": "aec8b15d3534f674ed5586130c5abceaf7e4dba32c8133ec7fd421315e8e6d9a",
-    "mainnet.md": "113a8336af629c560a1863c816736727b5a12903bf4b18dad2c389267fbd5a24",
-    "testnet.json": "ea2b36617e3b21a8c10ae46adf797ac4b5ee3c63f1efaf156f162e1749bd1f7e",
-    "testnet.md": "166ee8f763af31ff3d951c04c0dcb101bad274bb014e261de803ca453afcd739",
+    "mainnet.json": "dcdc8bddbb0e02b67d2c68eea03beb87184f14e58535e9ef625eeb5f19acfcef",
+    "mainnet.md": "a6add700cc07c5b2c541cfc8bcabadcee6f4626a45b9b7f3f33251d911d653fb",
+    "testnet.json": "70c997137a23dd108244a228d3802dad385ff664b2b17258c19dfdabc883e274",
+    "testnet.md": "fda4b62094c4ab99d9f008641c754b121da9066fed69088591f60e797f889221",
     "tokenlist/bsc_testnet.tokenlist.json": "e9ddfa76f3e09376e7501ef28e12a2f1a3b53b528e128d962a607bbf31d97cc8",
-    "tokenlist/ethereum_sepolia.tokenlist.json": "277937cf28b14cec79b1045a8996e3f67b7fa7330a8a5bd006110590a051b3fb",
+    "tokenlist/ethereum_sepolia.tokenlist.json": "fb3417a011c7a09ebbc098acfda07168e303497a8f28918a6095f0cad41da3fb",
     "tokenlist/ethereum.tokenlist.json": "98af680b7a6996748ad14d832f4e339e406ba15804d699bcd33826c3407abb21"
   }
 }
