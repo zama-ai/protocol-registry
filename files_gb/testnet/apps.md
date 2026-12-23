@@ -16,6 +16,8 @@ Apps & tokens on testnet: the confidential tokens and their registry, confidenti
 | ---- | ------ | ------- | ---------------- |
 | Confidential USDC (Mock) | `cUSDCMock` | [`0xbD875FBC6048461f703691793049Da082CeF9e78`](https://testnet.bscscan.com/address/0xbD875FBC6048461f703691793049Da082CeF9e78) | [`0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC`](https://testnet.bscscan.com/address/0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC) |
 
+Machine-readable list of these tokens: [token list](https://registry.zama.org/tokenlist/bsc_testnet.tokenlist.json).
+
 #### Other contracts
 
 | Contract | Address |
@@ -76,6 +78,8 @@ Apps & tokens on testnet: the confidential tokens and their registry, confidenti
 | Confidential WETH (Mock) | `cWETHMock` | [`0x46208622DA27d91db4f0393733C8BA082ed83158`](https://eth-sepolia.blockscout.com/address/0x46208622DA27d91db4f0393733C8BA082ed83158) | [`0xff54739b16576FA5402F211D0b938469Ab9A5f3F`](https://eth-sepolia.blockscout.com/address/0xff54739b16576FA5402F211D0b938469Ab9A5f3F) |
 | Confidential XAUt (Mock) | `cXAUtMock` | [`0xe4FcF848739845BC81Dee1d5352cf3844F0a60C7`](https://eth-sepolia.blockscout.com/address/0xe4FcF848739845BC81Dee1d5352cf3844F0a60C7) | [`0x24377AE4AA0C45ecEe71225007f17c5D423dd940`](https://eth-sepolia.blockscout.com/address/0x24377AE4AA0C45ecEe71225007f17c5D423dd940) |
 | Confidential ZAMA (Mock) | `cZAMAMock` | [`0xf2D628d2598aF4eAF94CB76a437Ff86CA78FfbFB`](https://eth-sepolia.blockscout.com/address/0xf2D628d2598aF4eAF94CB76a437Ff86CA78FfbFB) | [`0x9216F67a276B4bf1D883C4Ec24095C2bc53C2ef4`](https://eth-sepolia.blockscout.com/address/0x9216F67a276B4bf1D883C4Ec24095C2bc53C2ef4) |
+
+Machine-readable list of these tokens: [token list](https://registry.zama.org/tokenlist/ethereum_sepolia.tokenlist.json).
 
 #### Other contracts
 

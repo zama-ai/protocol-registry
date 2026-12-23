@@ -114,7 +114,7 @@
       "domain": "protocol",
       "note": "Only owns ZAMA_OFT_BNB.",
       "threshold": 3,
-      "total_signers": 5,
+      "total_signers": 6,
       "type": "gnosis_safe"
     },
     "BSC_ACL_HOST": {
@@ -1361,9 +1361,7 @@
       "chain": "gateway",
       "deployment_block": 1527,
       "domain": "protocol",
-      "note": "Controls pausers for GATEWAY_CONFIG, DECRYPTION, INPUT_VERIFICATION",
-      "owner": "GATEWAY_SAFE",
-      "owner_address": "0x5f0F86BcEad6976711C9B131bCa5D30E767fe2bE",
+      "note": "Controls pausers for GATEWAY_CONFIG, DECRYPTION, INPUT_VERIFICATION. No owner of its own: pausers are managed by the owner of GATEWAY_CONFIG (GATEWAY_SAFE).",
       "type": "pauser_set"
     },
     "PAUSER_SET_HOST": {
@@ -1371,9 +1369,7 @@
       "chain": "ethereum",
       "deployment_block": 23832655,
       "domain": "protocol",
-      "note": "Controls pausers for ACL_HOST and PAUSER_SET_WRAPPER",
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0xB6D69D5F334d8B97B194617B53c6aB62f8681Ef3",
+      "note": "Controls pausers for ACL_HOST and PAUSER_SET_WRAPPER. No owner of its own: pausers are managed by the owner of ACL_HOST (PROTOCOL_DAO).",
       "type": "pauser_set"
     },
     "PAUSER_SET_WRAPPER": {

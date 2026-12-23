@@ -240,7 +240,7 @@
 
 | Contract | Type | Address | Notes |
 | -------- | ---- | ------- | ----- |
-| `PAUSER_SET_HOST` | `pauser_set` | [`0xc62392B4100a1bD45AbDBf91E70f1E4349402b46`](https://eth-sepolia.blockscout.com/address/0xc62392B4100a1bD45AbDBf91E70f1E4349402b46) | — |
+| `PAUSER_SET_HOST` | `pauser_set` | [`0xc62392B4100a1bD45AbDBf91E70f1E4349402b46`](https://eth-sepolia.blockscout.com/address/0xc62392B4100a1bD45AbDBf91E70f1E4349402b46) | No owner of its own: pausers are managed by the owner of ACL_HOST (PROTOCOL_DAO). |
 | `PAUSER_SET_WRAPPER` | `pauser_set_wrapper` | [`0xEd03Be6711787f3068885137723504a075514040`](https://eth-sepolia.blockscout.com/address/0xEd03Be6711787f3068885137723504a075514040) | — |
 
 ### Fees
@@ -284,7 +284,7 @@
 
 | Contract | Type | Address | Notes |
 | -------- | ---- | ------- | ----- |
-| `PAUSER_SET_GATEWAY` | `pauser_set` | [`0x057dC9855536470A6D8C21d075bA17EA062A5dE7`](https://explorer.testnet.zama.org/address/0x057dC9855536470A6D8C21d075bA17EA062A5dE7) | — |
+| `PAUSER_SET_GATEWAY` | `pauser_set` | [`0x057dC9855536470A6D8C21d075bA17EA062A5dE7`](https://explorer.testnet.zama.org/address/0x057dC9855536470A6D8C21d075bA17EA062A5dE7) | No owner of its own: pausers are managed by the owner of GATEWAY_CONFIG (GATEWAY_SAFE). |
 
 ### Fees
 

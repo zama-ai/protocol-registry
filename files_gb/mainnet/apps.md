@@ -48,6 +48,8 @@ Apps & tokens on mainnet: the confidential tokens and their registry, confidenti
 | Confidential yzPRVT | `cyzPRVT` | [`0x4Ee9f7127989cACE1929217190C098b7499e8d4E`](https://eth.blockscout.com/address/0x4Ee9f7127989cACE1929217190C098b7499e8d4E) | [`0xC15bBF1Ad6129859628d06115a64581006EC62aC`](https://eth.blockscout.com/address/0xC15bBF1Ad6129859628d06115a64581006EC62aC) |
 | Confidential ZAMA | `cZAMA` | [`0x80CB147Fd86dC6dEe3Eee7e4Cee33d1397d98071`](https://eth.blockscout.com/address/0x80CB147Fd86dC6dEe3Eee7e4Cee33d1397d98071) | [`0xA12CC123ba206d4031D1c7f6223D1C2Ec249f4f3`](https://eth.blockscout.com/address/0xA12CC123ba206d4031D1c7f6223D1C2Ec249f4f3) |
 
+Machine-readable list of these tokens: [token list](https://registry.zama.org/tokenlist/ethereum.tokenlist.json).
+
 #### Other contracts
 
 | Contract | Address |

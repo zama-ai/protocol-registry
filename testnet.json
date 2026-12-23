@@ -237,6 +237,7 @@
     "BNB_PAUSER_SET_HOST": {
       "address": "0x50BE8E5f57bd7A8A22fEfd0340Bbe8b425A4a1A3",
       "chain": "bsc_testnet",
+      "deployment_block": 139783956,
       "domain": "protocol",
       "note": "Immutable PauserSet on BNB Testnet. Registered pauser: 0xb7D919BDC506E23BE2f34E9dBa25B2Af4C5141f0",
       "source_verified": true,
@@ -1424,8 +1425,7 @@
       "chain": "gateway_testnet",
       "deployment_block": 977,
       "domain": "protocol",
-      "owner": "GATEWAY_SAFE",
-      "owner_address": "0x3241b3A4036a356c5D7e36a432Da2B8e5739D9c9",
+      "note": "No owner of its own: pausers are managed by the owner of GATEWAY_CONFIG (GATEWAY_SAFE).",
       "type": "pauser_set"
     },
     "PAUSER_SET_HOST": {
@@ -1433,8 +1433,7 @@
       "chain": "ethereum_sepolia",
       "deployment_block": 9465271,
       "domain": "protocol",
-      "owner": "PROTOCOL_DAO",
-      "owner_address": "0x08e8a84c3c8c7cba165B1adcf67Ae4639eF84f52",
+      "note": "No owner of its own: pausers are managed by the owner of ACL_HOST (PROTOCOL_DAO).",
       "type": "pauser_set"
     },
     "PAUSER_SET_WRAPPER": {

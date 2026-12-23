@@ -15,3 +15,9 @@ Core contracts are the FHEVM host and Gateway contracts, the ZAMA token and its 
 * [Apps & tokens](testnet/apps.md)
 
 Machine-readable versions are published in the [zama-ai/protocol-registry](https://github.com/zama-ai/protocol-registry) repository.
+
+The confidential tokens of each network are also published as a [Token Lists](https://tokenlists.org) file:
+
+* Ethereum: [`https://registry.zama.org/tokenlist/ethereum.tokenlist.json`](https://registry.zama.org/tokenlist/ethereum.tokenlist.json)
+* BSC Testnet: [`https://registry.zama.org/tokenlist/bsc_testnet.tokenlist.json`](https://registry.zama.org/tokenlist/bsc_testnet.tokenlist.json)
+* Ethereum Sepolia: [`https://registry.zama.org/tokenlist/ethereum_sepolia.tokenlist.json`](https://registry.zama.org/tokenlist/ethereum_sepolia.tokenlist.json)

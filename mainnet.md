@@ -226,7 +226,7 @@
 
 | Contract | Type | Address | Notes |
 | -------- | ---- | ------- | ----- |
-| `PAUSER_SET_HOST` | `pauser_set` | [`0xbBfE1680b4a63ED05f7F80CE330BED7C992A586C`](https://eth.blockscout.com/address/0xbBfE1680b4a63ED05f7F80CE330BED7C992A586C) | Controls pausers for ACL_HOST and PAUSER_SET_WRAPPER |
+| `PAUSER_SET_HOST` | `pauser_set` | [`0xbBfE1680b4a63ED05f7F80CE330BED7C992A586C`](https://eth.blockscout.com/address/0xbBfE1680b4a63ED05f7F80CE330BED7C992A586C) | Controls pausers for ACL_HOST and PAUSER_SET_WRAPPER. No owner of its own: pausers are managed by the owner of ACL_HOST (PROTOCOL_DAO). |
 | `PAUSER_SET_WRAPPER` | `pauser_set_wrapper` | [`0x08940bC8944A17E64AA9F5398046ABc75bB26699`](https://eth.blockscout.com/address/0x08940bC8944A17E64AA9F5398046ABc75bB26699) | Controls pauser role on ZAMA_TOKEN |
 
 ### Fees
@@ -270,7 +270,7 @@
 
 | Contract | Type | Address | Notes |
 | -------- | ---- | ------- | ----- |
-| `PAUSER_SET_GATEWAY` | `pauser_set` | [`0x571ecb596fCc5c840DA35CbeCA175580db50ac1b`](https://explorer.mainnet.zama.org/address/0x571ecb596fCc5c840DA35CbeCA175580db50ac1b) | Controls pausers for GATEWAY_CONFIG, DECRYPTION, INPUT_VERIFICATION |
+| `PAUSER_SET_GATEWAY` | `pauser_set` | [`0x571ecb596fCc5c840DA35CbeCA175580db50ac1b`](https://explorer.mainnet.zama.org/address/0x571ecb596fCc5c840DA35CbeCA175580db50ac1b) | Controls pausers for GATEWAY_CONFIG, DECRYPTION, INPUT_VERIFICATION. No owner of its own: pausers are managed by the owner of GATEWAY_CONFIG (GATEWAY_SAFE). |
 
 ### Fees
 
